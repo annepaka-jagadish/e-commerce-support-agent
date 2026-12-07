@@ -1,6 +1,11 @@
+import asyncio
 import os
-import subprocess
 import sys
+from pathlib import Path
+
+import httpx
+import psycopg
+import pytest
 
 # Must precede any support_agent import: get_settings() is lru_cache'd.
 os.environ.setdefault(
@@ -9,16 +14,12 @@ os.environ.setdefault(
 )
 os.environ.setdefault("APP_ENV", "test")
 
-import asyncio
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 if sys.platform == "win32":
     asyncio.set_event_loop_policy(asyncio.WindowsSelectorEventLoopPolicy())
 
-import httpx
-import psycopg
-import pytest
-
-from support_agent.core import db
+from support_agent.core import db  # noqa: E402
 
 TEST_DB_URL = os.environ["AGENT_DB_URL"]
 MAINTENANCE_URL = TEST_DB_URL.rsplit("/", 1)[0] + "/postgres"
@@ -27,18 +28,22 @@ TEST_DB_NAME = TEST_DB_URL.rsplit("/", 1)[1]
 
 @pytest.fixture(scope="session", autouse=True)
 def _agent_test_db():
+    # Fresh DB every session: no stale alembic_version, no drift from deleted branches.
     try:
         with psycopg.connect(MAINTENANCE_URL, autocommit=True) as c:
+            # c.execute(f'DROP DATABASE IF EXISTS "{TEST_DB_NAME}" WITH (FORCE)')
             c.execute(f'CREATE DATABASE "{TEST_DB_NAME}"')
     except psycopg.errors.DuplicateDatabase:
         pass
-    env = {**os.environ, "AGENT_DB_URL": TEST_DB_URL, "APP_ENV": "test"}
-    subprocess.run(
-        ["uv", "run", "alembic", "upgrade", "head"],
-        check=True,
-        env=env,
-        capture_output=True,
-    )
+
+    from alembic import command
+    from alembic.config import Config
+
+    from support_agent.core.config import get_settings
+
+    get_settings.cache_clear()
+    cfg = Config(str(PROJECT_ROOT / "alembic.ini"))
+    command.upgrade(cfg, "head")
 
 
 @pytest.fixture
