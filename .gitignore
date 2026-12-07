@@ -25,7 +25,7 @@ htmlcov/
 
 # --- project-specific runtime artifacts ---
 # Local data / dumps that must NOT be committed.
-data/
+# data/
 *.sqlite
 *.db
 handoffs/

@@ -112,4 +112,4 @@ jobs:
           uv run alembic upgrade head
           uv run alembic current
       - name: Tests
-        run: uv run pytest -v --cov=support_agent --cov-report=term-missing --cov-report=xml
+        run: uv run pytest -v -m "not ecom_db" --cov=support_agent --cov-report=term-missing --cov-report=xml

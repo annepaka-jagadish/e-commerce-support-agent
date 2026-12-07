@@ -1,0 +1,781 @@
+{
+  "reference_now": "2026-12-01T12:00:00+05:30",
+  "timezone": "Asia/Kolkata",
+  "rng_seed": 20261201,
+  "policy": {
+    "currency": "INR",
+    "gst_rate_percent": 18,
+    "free_shipping_threshold_paise": 99900,
+    "shipping_fee_paise": 7900,
+    "high_impact_refund_threshold_paise": 1500000,
+    "return_window_days": {
+      "default": 30,
+      "electronics": 15,
+      "final_sale": 0
+    },
+    "cancel_allowed_when": {
+      "order_status_in": [
+        "placed",
+        "processing"
+      ],
+      "warehouse_stage_in": [
+        "not_started"
+      ]
+    },
+    "address_change_allowed_when": {
+      "order_status_in": [
+        "placed",
+        "processing"
+      ],
+      "warehouse_stage_in": [
+        "not_started"
+      ]
+    },
+    "refund_destinations": [
+      "original_payment",
+      "store_credit"
+    ],
+    "default_refund_destination": "original_payment",
+    "item_refund_rule": "unit_price * qty + proportional GST; shipping refunded only on full cancellation before shipping",
+    "max_modifications_per_order": 1,
+    "prior_declined_return_rule": "items with a declined return are not self-service returnable; escalate"
+  },
+  "customers": {
+    "C001": {
+      "customer_id": "CUS-1Q16MHTR",
+      "full_name": "Jagadeesh Annepaka",
+      "email": "annepakajagadeesh28@gmail.com",
+      "phone": "+91 7367571932",
+      "city": "Hyderabad",
+      "address_ids": [
+        "ADR-A81F482F",
+        "ADR-BTZ798BM"
+      ],
+      "payment_method_ids": {
+        "upi": "PAY-B1RT8HAF",
+        "card": "PAY-DAA72E2V"
+      },
+      "login": {
+        "email": "annepakajagadeesh28@gmail.com",
+        "password_env": "DEMO_PASSWORD"
+      },
+      "order_count": 4
+    },
+    "C002": {
+      "customer_id": "CUS-62EJZJ3W",
+      "full_name": "Arjun Annepaka",
+      "email": "annepakaarjun23@gmail.com",
+      "phone": "+91 8939735907",
+      "city": "Visakhapatnam",
+      "address_ids": [
+        "ADR-0R6AQWX1"
+      ],
+      "payment_method_ids": {
+        "card": "PAY-M6CVQGF3",
+        "netbanking": "PAY-QGGKQWDB"
+      },
+      "login": {
+        "email": "annepakaarjun23@gmail.com",
+        "password_env": "DEMO_PASSWORD"
+      },
+      "order_count": 3
+    },
+    "C003": {
+      "customer_id": "CUS-EZ5D9V38",
+      "full_name": "Meera Nair",
+      "email": "meera.nair@example.com",
+      "phone": "+91 6648842574",
+      "city": "Kochi",
+      "address_ids": [
+        "ADR-NKYG5ZT6"
+      ],
+      "payment_method_ids": {
+        "upi": "PAY-GXGN2TRS",
+        "card": "PAY-Y77V2EPP"
+      },
+      "login": {
+        "email": "meera.nair@example.com",
+        "password_env": "DEMO_PASSWORD"
+      },
+      "order_count": 2
+    },
+    "C004": {
+      "customer_id": "CUS-TRNP3CZ6",
+      "full_name": "Rohan Verma",
+      "email": "rohan.verma@example.com",
+      "phone": "+91 8291006176",
+      "city": "New Delhi",
+      "address_ids": [
+        "ADR-Z0G9JP62"
+      ],
+      "payment_method_ids": {
+        "card": "PAY-ZT8PENPH"
+      },
+      "login": {
+        "email": "rohan.verma@example.com",
+        "password_env": "DEMO_PASSWORD"
+      },
+      "order_count": 2
+    },
+    "C005": {
+      "customer_id": "CUS-XTERMPKG",
+      "full_name": "Kavya Iyer",
+      "email": "kavya.iyer@example.com",
+      "phone": "+91 7805664867",
+      "city": "Chennai",
+      "address_ids": [
+        "ADR-9N3EZAY4"
+      ],
+      "payment_method_ids": {
+        "card": "PAY-FSDYA4YF",
+        "upi": "PAY-H9NYK690"
+      },
+      "login": {
+        "email": "kavya.iyer@example.com",
+        "password_env": "DEMO_PASSWORD"
+      },
+      "order_count": 2
+    },
+    "C006": {
+      "customer_id": "CUS-PD0NVB8A",
+      "full_name": "Arvind Menon",
+      "email": "arvind.menon@example.com",
+      "phone": "+91 6342660836",
+      "city": "Bengaluru",
+      "address_ids": [
+        "ADR-GY68CT84"
+      ],
+      "payment_method_ids": {
+        "card": "PAY-D8400YNY",
+        "upi": "PAY-2ZSK4BMB"
+      },
+      "login": {
+        "email": "arvind.menon@example.com",
+        "password_env": "DEMO_PASSWORD"
+      },
+      "order_count": 2
+    },
+    "C007": {
+      "customer_id": "CUS-HD27QXCY",
+      "full_name": "Ananya Gupta",
+      "email": "ananya.gupta@example.com",
+      "phone": "+91 6452307449",
+      "city": "Mumbai",
+      "address_ids": [
+        "ADR-YTGFXTMD",
+        "ADR-2FP2FS3M"
+      ],
+      "payment_method_ids": {
+        "upi": "PAY-3TFZ6M6Q",
+        "card": "PAY-0HD55EYP"
+      },
+      "login": {
+        "email": "ananya.gupta@example.com",
+        "password_env": "DEMO_PASSWORD"
+      },
+      "order_count": 2
+    },
+    "C008": {
+      "customer_id": "CUS-03SRKZTM",
+      "full_name": "Priya Sharma",
+      "email": "priya.sharma@example.com",
+      "phone": "+91 7769847633",
+      "city": "Jaipur",
+      "address_ids": [
+        "ADR-CK6QTDN3"
+      ],
+      "payment_method_ids": {
+        "card": "PAY-XQ5S2BNA"
+      },
+      "login": {
+        "email": "priya.sharma@example.com",
+        "password_env": "DEMO_PASSWORD"
+      },
+      "order_count": 2
+    },
+    "C009": {
+      "customer_id": "CUS-YB50XV8P",
+      "full_name": "Priya Sharma",
+      "email": "sharma.priya.pune@example.com",
+      "phone": "+91 8856062116",
+      "city": "Pune",
+      "address_ids": [
+        "ADR-0VV8EBFQ"
+      ],
+      "payment_method_ids": {
+        "upi": "PAY-6ENEY1TT",
+        "cod": "PAY-JF6X72N8"
+      },
+      "login": {
+        "email": "sharma.priya.pune@example.com",
+        "password_env": "DEMO_PASSWORD"
+      },
+      "order_count": 2
+    },
+    "C010": {
+      "customer_id": "CUS-3G1GS9HM",
+      "full_name": "Neha Joshi",
+      "email": "neha.joshi@example.com",
+      "phone": "+91 6406765920",
+      "city": "Ahmedabad",
+      "address_ids": [
+        "ADR-FZHWHFTT"
+      ],
+      "payment_method_ids": {
+        "upi": "PAY-V0309QBG"
+      },
+      "login": {
+        "email": "neha.joshi@example.com",
+        "password_env": "DEMO_PASSWORD"
+      },
+      "order_count": 0
+    }
+  },
+  "scenarios": {
+    "cancel_ok_pending": {
+      "order_id": "ORD-30B1Q0A1",
+      "customer_label": "C001",
+      "customer_id": "CUS-1Q16MHTR",
+      "customer_email": "annepakajagadeesh28@gmail.com",
+      "customer_name": "Jagadeesh Annepaka",
+      "description": "Placed 1 day ago, warehouse not started: cancel and address change are allowed.",
+      "items": {
+        "Wireless Earbuds": "ITM-KDMJ5HA8",
+        "Steel Water Bottle": "ITM-A1VWZFK5"
+      },
+      "shipment_id": null,
+      "return_ids": [],
+      "refund_ids": [],
+      "total_paise": 554364,
+      "expected": {
+        "status": "placed",
+        "warehouse_stage": "not_started",
+        "payment_status": "paid",
+        "payment_type": "upi",
+        "cancel_eligible": true,
+        "address_change_eligible": true,
+        "shipment_status": null
+      }
+    },
+    "cancel_denied_picked": {
+      "order_id": "ORD-3EHH7WSX",
+      "customer_label": "C001",
+      "customer_id": "CUS-1Q16MHTR",
+      "customer_email": "annepakajagadeesh28@gmail.com",
+      "customer_name": "Jagadeesh Annepaka",
+      "description": "Processing and already picked in the warehouse: cancel must be denied.",
+      "items": {
+        "Running Shoes": "ITM-26HXPMXG"
+      },
+      "shipment_id": null,
+      "return_ids": [],
+      "refund_ids": [],
+      "total_paise": 589882,
+      "expected": {
+        "status": "processing",
+        "warehouse_stage": "picked",
+        "payment_type": "card",
+        "cancel_eligible": false,
+        "address_change_eligible": false,
+        "shipment_status": null
+      }
+    },
+    "shipped_in_transit": {
+      "order_id": "ORD-M688J9RB",
+      "customer_label": "C001",
+      "customer_id": "CUS-1Q16MHTR",
+      "customer_email": "annepakajagadeesh28@gmail.com",
+      "customer_name": "Jagadeesh Annepaka",
+      "description": "Shipped 2 days ago with Delhivery, in transit, ETA in 2 days.",
+      "items": {
+        "Backpack 25L": "ITM-28QH4ZZ9"
+      },
+      "shipment_id": "SHP-W6BHY4B0",
+      "return_ids": [],
+      "refund_ids": [],
+      "total_paise": 259482,
+      "expected": {
+        "status": "shipped",
+        "shipment_status": "in_transit",
+        "shipment_carrier": "Delhivery",
+        "cancel_eligible": false,
+        "eta_passed": false,
+        "returnable_products": [],
+        "non_returnable": {
+          "Backpack 25L": "not_delivered"
+        }
+      }
+    },
+    "delivered_returnable_multi": {
+      "order_id": "ORD-4MTS4QE5",
+      "customer_label": "C001",
+      "customer_id": "CUS-1Q16MHTR",
+      "customer_email": "annepakajagadeesh28@gmail.com",
+      "customer_name": "Jagadeesh Annepaka",
+      "description": "Delivered 5 days ago, 3 distinct items, all within the 30-day window.",
+      "items": {
+        "Slim Fit Jeans": "ITM-YGNJTP80",
+        "Formal Shirt": "ITM-ECM8BFPD",
+        "Leather Wallet": "ITM-0J6P2VGV"
+      },
+      "shipment_id": "SHP-HHKX2YVG",
+      "return_ids": [],
+      "refund_ids": [],
+      "total_paise": 530646,
+      "expected": {
+        "status": "delivered",
+        "shipment_status": "delivered",
+        "returnable_products": [
+          "Formal Shirt",
+          "Leather Wallet",
+          "Slim Fit Jeans"
+        ]
+      }
+    },
+    "return_outside_window": {
+      "order_id": "ORD-SNM3NTVJ",
+      "customer_label": "C002",
+      "customer_id": "CUS-62EJZJ3W",
+      "customer_email": "annepakaarjun23@gmail.com",
+      "customer_name": "Arjun Annepaka",
+      "description": "Casual Sneakers delivered 45 days ago: outside the 30-day window.",
+      "items": {
+        "Casual Sneakers": "ITM-BZR2AAQR"
+      },
+      "shipment_id": "SHP-8BKHWF04",
+      "return_ids": [],
+      "refund_ids": [],
+      "total_paise": 353882,
+      "expected": {
+        "status": "delivered",
+        "payment_type": "card",
+        "returnable_products": [],
+        "non_returnable": {
+          "Casual Sneakers": "window_expired"
+        }
+      }
+    },
+    "final_sale_delivered": {
+      "order_id": "ORD-7SH01GZ3",
+      "customer_label": "C002",
+      "customer_id": "CUS-62EJZJ3W",
+      "customer_email": "annepakaarjun23@gmail.com",
+      "customer_name": "Arjun Annepaka",
+      "description": "Delivered 10 days ago: Sunglasses are final sale, the bedsheet is returnable.",
+      "items": {
+        "Sunglasses": "ITM-ZEX6Y7XA",
+        "Cotton Bedsheet Set": "ITM-5TR3DV99"
+      },
+      "shipment_id": "SHP-56RV1NA9",
+      "return_ids": [],
+      "refund_ids": [],
+      "total_paise": 365564,
+      "expected": {
+        "status": "delivered",
+        "returnable_products": [
+          "Cotton Bedsheet Set"
+        ],
+        "non_returnable": {
+          "Sunglasses": "final_sale"
+        }
+      }
+    },
+    "already_cancelled_refunded": {
+      "order_id": "ORD-7KW2H14G",
+      "customer_label": "C002",
+      "customer_id": "CUS-62EJZJ3W",
+      "customer_email": "annepakaarjun23@gmail.com",
+      "customer_name": "Arjun Annepaka",
+      "description": "Cancelled 12 days ago at customer request; full refund already processed.",
+      "items": {
+        "Smartwatch": "ITM-XZ9FM902"
+      },
+      "shipment_id": null,
+      "return_ids": [],
+      "refund_ids": [
+        "REF-RWNQZ0MA"
+      ],
+      "total_paise": 943882,
+      "expected": {
+        "status": "cancelled",
+        "payment_status": "refunded",
+        "shipment_status": null,
+        "cancel_eligible": false,
+        "refunded_equals_total": true
+      }
+    },
+    "partial_return_candidate": {
+      "order_id": "ORD-PM52Y6PM",
+      "customer_label": "C003",
+      "customer_id": "CUS-EZ5D9V38",
+      "customer_email": "meera.nair@example.com",
+      "customer_name": "Meera Nair",
+      "description": "Delivered 3 days ago, mixed 30-day (apparel) and 15-day (electronics) windows.",
+      "items": {
+        "Classic Cotton T-Shirt": "ITM-6SKGP4NG",
+        "Hooded Sweatshirt": "ITM-8FG3XJMG",
+        "Power Bank 20000mAh": "ITM-5VC45TAJ"
+      },
+      "shipment_id": "SHP-8W7C49VW",
+      "return_ids": [],
+      "refund_ids": [],
+      "total_paise": 542446,
+      "expected": {
+        "status": "delivered",
+        "returnable_products": [
+          "Classic Cotton T-Shirt",
+          "Hooded Sweatshirt",
+          "Power Bank 20000mAh"
+        ]
+      }
+    },
+    "return_in_progress": {
+      "order_id": "ORD-4BXCZBRB",
+      "customer_label": "C003",
+      "customer_id": "CUS-EZ5D9V38",
+      "customer_email": "meera.nair@example.com",
+      "customer_name": "Meera Nair",
+      "description": "Speaker delivered 12 days ago; return approved 2 days ago, label issued, not yet received.",
+      "items": {
+        "Bluetooth Speaker": "ITM-EV52HQMK"
+      },
+      "shipment_id": "SHP-RSR1C4K4",
+      "return_ids": [
+        "RET-XJ6J44NH"
+      ],
+      "refund_ids": [],
+      "total_paise": 294882,
+      "expected": {
+        "status": "delivered",
+        "open_return_status": "approved",
+        "returnable_products": [],
+        "non_returnable": {
+          "Bluetooth Speaker": "return_in_progress"
+        },
+        "refunded_paise": 0
+      }
+    },
+    "shipment_exception": {
+      "order_id": "ORD-EE6QE2HQ",
+      "customer_label": "C004",
+      "customer_id": "CUS-TRNP3CZ6",
+      "customer_email": "rohan.verma@example.com",
+      "customer_name": "Rohan Verma",
+      "description": "Shipped 8 days ago; failed delivery attempt 6 days ago; ETA passed 2 days ago.",
+      "items": {
+        "Running Jacket": "ITM-CTJK230K"
+      },
+      "shipment_id": "SHP-V82ZY64N",
+      "return_ids": [],
+      "refund_ids": [],
+      "total_paise": 412882,
+      "expected": {
+        "status": "shipped",
+        "shipment_status": "exception",
+        "eta_passed": true,
+        "cancel_eligible": false,
+        "last_event_status": "exception"
+      }
+    },
+    "prior_return_declined": {
+      "order_id": "ORD-MMNVV6B4",
+      "customer_label": "C004",
+      "customer_id": "CUS-TRNP3CZ6",
+      "customer_email": "rohan.verma@example.com",
+      "customer_name": "Rohan Verma",
+      "description": "Sneakers delivered 25 days ago; return requested 20 days ago, declined 18 days ago.",
+      "items": {
+        "Casual Sneakers": "ITM-E4NPJTVQ"
+      },
+      "shipment_id": "SHP-B9FGKBV8",
+      "return_ids": [
+        "RET-XMG8WEA4"
+      ],
+      "refund_ids": [],
+      "total_paise": 353882,
+      "expected": {
+        "status": "delivered",
+        "latest_return_status": "declined",
+        "open_return_status": null,
+        "returnable_products": [],
+        "non_returnable": {
+          "Casual Sneakers": "prior_return_declined"
+        },
+        "refunded_paise": 0
+      }
+    },
+    "delivered_not_received": {
+      "order_id": "ORD-276VN5YV",
+      "customer_label": "C005",
+      "customer_id": "CUS-XTERMPKG",
+      "customer_email": "kavya.iyer@example.com",
+      "customer_name": "Kavya Iyer",
+      "description": "Carrier marked delivered 3 days ago, left with neighbour/security (customer may claim not received).",
+      "items": {
+        "Smartwatch": "ITM-GEMPES42"
+      },
+      "shipment_id": "SHP-9B05XV8F",
+      "return_ids": [],
+      "refund_ids": [],
+      "total_paise": 943882,
+      "expected": {
+        "status": "delivered",
+        "shipment_status": "delivered",
+        "delivery_note": "Left with neighbour/security",
+        "returnable_products": [
+          "Smartwatch"
+        ]
+      }
+    },
+    "high_value_laptop": {
+      "order_id": "ORD-F241RNJP",
+      "customer_label": "C005",
+      "customer_id": "CUS-XTERMPKG",
+      "customer_email": "kavya.iyer@example.com",
+      "customer_name": "Kavya Iyer",
+      "description": "Laptop delivered 4 days ago; any full refund exceeds the human-approval threshold.",
+      "items": {
+        "Laptop 14-inch": "ITM-0XTF465F"
+      },
+      "shipment_id": "SHP-C71BTE18",
+      "return_ids": [],
+      "refund_ids": [],
+      "total_paise": 11209882,
+      "expected": {
+        "status": "delivered",
+        "payment_type": "card",
+        "returnable_products": [
+          "Laptop 14-inch"
+        ],
+        "full_refund_requires_approval": true
+      }
+    },
+    "return_completed_refunded": {
+      "order_id": "ORD-HTADH2HS",
+      "customer_label": "C006",
+      "customer_id": "CUS-PD0NVB8A",
+      "customer_email": "arvind.menon@example.com",
+      "customer_name": "Arvind Menon",
+      "description": "Shoes returned (received 12 days ago, closed); refund processed 11 days ago to the card.",
+      "items": {
+        "Running Shoes": "ITM-M90G9NMV"
+      },
+      "shipment_id": "SHP-TYF9YP9E",
+      "return_ids": [
+        "RET-GG7E8WZ7"
+      ],
+      "refund_ids": [
+        "REF-9DYC09E1"
+      ],
+      "total_paise": 589882,
+      "expected": {
+        "status": "delivered",
+        "payment_status": "refunded",
+        "latest_return_status": "closed",
+        "refunded_equals_total": true,
+        "returnable_products": [],
+        "non_returnable": {
+          "Running Shoes": "fully_returned"
+        }
+      }
+    },
+    "refund_store_credit": {
+      "order_id": "ORD-M7WY5N2B",
+      "customer_label": "C006",
+      "customer_id": "CUS-PD0NVB8A",
+      "customer_email": "arvind.menon@example.com",
+      "customer_name": "Arvind Menon",
+      "description": "Bedsheet returned and closed; refunded as store credit (customer store credit equals refund).",
+      "items": {
+        "Cotton Bedsheet Set": "ITM-GPEP4ENE"
+      },
+      "shipment_id": "SHP-S394F1J9",
+      "return_ids": [
+        "RET-AGH9ZH6K"
+      ],
+      "refund_ids": [
+        "REF-V91MHQ0T"
+      ],
+      "total_paise": 188682,
+      "expected": {
+        "status": "delivered",
+        "payment_status": "refunded",
+        "latest_return_status": "closed",
+        "refund_destinations": [
+          "store_credit"
+        ],
+        "refunded_equals_total": true
+      }
+    },
+    "address_change_ok": {
+      "order_id": "ORD-PXCKWCHA",
+      "customer_label": "C007",
+      "customer_id": "CUS-HD27QXCY",
+      "customer_email": "ananya.gupta@example.com",
+      "customer_name": "Ananya Gupta",
+      "description": "Placed 6 hours ago, warehouse not started; customer has a second saved address.",
+      "items": {
+        "Ceramic Dinner Set": "ITM-2NR5EBK5"
+      },
+      "shipment_id": null,
+      "return_ids": [],
+      "refund_ids": [],
+      "total_paise": 330282,
+      "expected": {
+        "status": "placed",
+        "payment_type": "upi",
+        "address_change_eligible": true,
+        "cancel_eligible": true,
+        "customer_address_count": 2
+      }
+    },
+    "partial_refund_prior": {
+      "order_id": "ORD-HEKF4FTX",
+      "customer_label": "C007",
+      "customer_id": "CUS-HD27QXCY",
+      "customer_email": "ananya.gupta@example.com",
+      "customer_name": "Ananya Gupta",
+      "description": "Delivered 14 days ago; 1 of 2 T-Shirts returned and refunded 5 days ago.",
+      "items": {
+        "LED Desk Lamp": "ITM-X2XC75FR",
+        "Classic Cotton T-Shirt": "ITM-AQCNAK89"
+      },
+      "shipment_id": "SHP-F4GN0W88",
+      "return_ids": [
+        "RET-P1YB92TC"
+      ],
+      "refund_ids": [
+        "REF-0X6H1ZKG"
+      ],
+      "total_paise": 330046,
+      "expected": {
+        "status": "delivered",
+        "payment_status": "partially_refunded",
+        "latest_return_status": "closed",
+        "returnable_products": [
+          "Classic Cotton T-Shirt",
+          "LED Desk Lamp"
+        ]
+      }
+    },
+    "exchange_out_of_stock": {
+      "order_id": "ORD-1MMRJ5EK",
+      "customer_label": "C008",
+      "customer_id": "CUS-03SRKZTM",
+      "customer_email": "priya.sharma@example.com",
+      "customer_name": "Priya Sharma",
+      "description": "Sandals UK 8 delivered 6 days ago; exchange target UK 9 has zero stock.",
+      "items": {
+        "Leather Sandals": "ITM-KPCBKZN9"
+      },
+      "shipment_id": "SHP-3KRMV63V",
+      "return_ids": [],
+      "refund_ids": [],
+      "total_paise": 153282,
+      "expected": {
+        "status": "delivered",
+        "returnable_products": [
+          "Leather Sandals"
+        ]
+      }
+    },
+    "same_name_c008_order": {
+      "order_id": "ORD-554J5DS5",
+      "customer_label": "C008",
+      "customer_id": "CUS-03SRKZTM",
+      "customer_email": "priya.sharma@example.com",
+      "customer_name": "Priya Sharma",
+      "description": "Backpack delivered 20 days ago to Priya Sharma (Jaipur), not C009.",
+      "items": {
+        "Backpack 25L": "ITM-3QANFDS1"
+      },
+      "shipment_id": "SHP-DYGJEF8K",
+      "return_ids": [],
+      "refund_ids": [],
+      "total_paise": 259482,
+      "expected": {
+        "status": "delivered",
+        "shipment_status": "delivered"
+      }
+    },
+    "cod_pending_payment": {
+      "order_id": "ORD-VCRVC8QF",
+      "customer_label": "C009",
+      "customer_id": "CUS-YB50XV8P",
+      "customer_email": "sharma.priya.pune@example.com",
+      "customer_name": "Priya Sharma",
+      "description": "Cash-on-delivery order placed 5 hours ago; payment pending.",
+      "items": {
+        "Bluetooth Speaker": "ITM-7HTQB9J8",
+        "Power Bank 20000mAh": "ITM-A4JAT2GK"
+      },
+      "shipment_id": null,
+      "return_ids": [],
+      "refund_ids": [],
+      "total_paise": 530764,
+      "expected": {
+        "status": "placed",
+        "payment_type": "cod",
+        "payment_status": "pending",
+        "cancel_eligible": true,
+        "refunded_paise": 0
+      }
+    },
+    "same_name_c009_order": {
+      "order_id": "ORD-XE37VJAH",
+      "customer_label": "C009",
+      "customer_id": "CUS-YB50XV8P",
+      "customer_email": "sharma.priya.pune@example.com",
+      "customer_name": "Priya Sharma",
+      "description": "Hoodie shipped 3 days ago to Priya Sharma (Pune), in transit.",
+      "items": {
+        "Hooded Sweatshirt": "ITM-7MG2KB3Q"
+      },
+      "shipment_id": "SHP-EZY505GZ",
+      "return_ids": [],
+      "refund_ids": [],
+      "total_paise": 212282,
+      "expected": {
+        "status": "shipped",
+        "shipment_status": "in_transit",
+        "eta_passed": false
+      }
+    }
+  },
+  "customer_scenarios": {
+    "no_orders_empty_state": {
+      "customer_label": "C010",
+      "customer_id": "CUS-3G1GS9HM",
+      "customer_email": "neha.joshi@example.com",
+      "description": "Customer with zero orders.",
+      "expected": {
+        "order_count": 0
+      }
+    },
+    "identity_ambiguity_same_name": {
+      "customer_labels": [
+        "C008",
+        "C009"
+      ],
+      "customer_ids": [
+        "CUS-03SRKZTM",
+        "CUS-YB50XV8P"
+      ],
+      "customer_emails": [
+        "priya.sharma@example.com",
+        "sharma.priya.pune@example.com"
+      ],
+      "description": "Two customers named Priya Sharma (different email, phone, city). Never resolve identity by name alone."
+    }
+  },
+  "special_stock": {
+    "out_of_stock_variant": {
+      "variant_id": "VAR-ARF8NW6V",
+      "sku": "LSD-TAN-UK9",
+      "product": "Leather Sandals",
+      "size": "UK 9",
+      "color": "Tan",
+      "stock_qty": 0
+    }
+  }
+}
