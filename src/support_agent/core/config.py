@@ -3,7 +3,7 @@
 from datetime import datetime
 from functools import lru_cache
 
-from pydantic import SecretStr
+from pydantic import Field, SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -33,6 +33,28 @@ class Settings(BaseSettings):
     # Per-call timeout for read-risk tools.
     tool_timeout_read_seconds: float = 5.0
     # Qdrant / LLM / tracing fields land with the slices that need them.
+
+    # --- LLM provider (OpenAI-compatible router) ---
+    llm_base_url: str = "https://api.airouter.in/v1"
+    llm_api_key: SecretStr = SecretStr("")  # empty by default so CI/tests can load settings
+    llm_model: str = "openai/gpt-4.1-nano"
+    llm_temperature: float = Field(default=0.0, ge=0.0, le=2.0)
+    llm_max_tokens: int = Field(default=600, ge=1)
+    llm_timeout_seconds: float = Field(default=20.0, gt=0)
+    llm_max_retries: int = Field(default=2, ge=0, le=5)
+
+    # --- Agent loop limits (per turn) ---
+    history_window_turns: int = Field(default=6, ge=1)
+    agent_max_steps: int = Field(default=6, ge=1)
+    agent_max_tool_calls: int = Field(default=5, ge=1)
+    agent_max_repeated_calls: int = Field(default=3, ge=2)
+    agent_max_tool_failures: int = Field(default=2, ge=1)
+    agent_max_invalid_actions: int = Field(default=2, ge=1)
+    agent_token_budget: int = Field(default=20_000, ge=1)
+    agent_turn_timeout_seconds: float = Field(default=45.0, gt=0)
+    agent_stale_turn_margin_seconds: float = Field(default=30.0, ge=0)
+
+    # --- /chat ---
 
 
 @lru_cache

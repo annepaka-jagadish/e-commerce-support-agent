@@ -59,3 +59,23 @@ class EmailExistsUseLogin(AppError):
     code = "EMAIL_EXISTS_USE_LOGIN"
     http_status = 409
     message = "This email already has a store account — sign in with it"
+
+
+class ConversationNotFound(AppError):
+    """Missing or not owned by the caller. Same answer for both, so ids can't be enumerated."""
+
+    code = "CONVERSATION_NOT_FOUND"
+    http_status = 404
+    message = "Conversation not found."
+
+
+class ConversationBusy(AppError):
+    code = "CONVERSATION_BUSY"
+    http_status = 409
+    message = "A previous message in this conversation is still being processed."
+
+
+class ServiceUnavailable(AppError):
+    code = "SERVICE_UNAVAILABLE"
+    http_status = 503
+    message = "The assistant is temporarily unavailable. Please try again."
