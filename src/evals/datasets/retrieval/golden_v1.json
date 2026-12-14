@@ -1,0 +1,1266 @@
+{
+  "version": "1.0",
+  "description": "Single-query retrieval golden set, Amazon.in help corpus",
+  "created_at": "2026-12-11",
+  "questions": [
+    {
+      "id": "q001",
+      "question": "How do I start a return for an eligible item on Amazon.in?",
+      "expected_output": "Sign in to Amazon.in and open Your Orders. Select the item you want to return or replace, choose a reason from the menu, and follow the on-screen instructions. Before starting, note that both the item and your shipping address must meet the return eligibility requirements. If your address is not eligible for pickup, Amazon will provide a Self-Return option instead. Marketplace items can be identified by the “Sold and Shipped by” seller message on the product detail page. Once the return is processed, the refund follows the Amazon.in Refund Policy.",
+      "category": "returns",
+      "difficulty": "easy",
+      "sources": [
+        {
+          "doc_id": "201149900",
+          "doc_title": "Returns and Replacements - FAQ",
+          "heading_path": [
+            "Returns and Replacements - FAQ",
+            "3. How to return items?"
+          ],
+          "chunk_ids": [
+            "da815c08-2dbc-5274-90b6-d76ca3855a02"
+          ]
+        }
+      ],
+      "notes": "single-chunk direct; 1 chunk(s); Basic return initiation; includes address/item eligibility and self-return exception."
+    },
+    {
+      "id": "q002",
+      "question": "What condition does an item need to be in for Amazon to accept a return after I report a problem?",
+      "expected_output": "The item must be within its applicable return window and qualify under the policy, such as being physically damaged, defective, missing parts or accessories, or different from its product-page description. Amazon may verify that the item was not damaged while in your possession and was not different from what was shipped. It must be returned in its original condition, including the manufacturer’s box, intact MRP tag, user manual, warranty card, and all accessories. Before returning an electronic device, remove any personal information stored on it.",
+      "category": "returns",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "202111910",
+          "doc_title": "Amazon.in Returns Policy",
+          "heading_path": [
+            "Amazon.in Returns Policy",
+            "General Returns Policy",
+            "(continued)"
+          ],
+          "chunk_ids": [
+            "6354b5e4-1dd1-5fe3-a086-98e135226a6d"
+          ]
+        }
+      ],
+      "notes": "single-chunk paraphrase; 1 chunk(s); Constraint-focused return eligibility, original-condition checks, and data-removal requirement."
+    },
+    {
+      "id": "q003",
+      "question": "Can I get a refund for an accidental Kindle book purchase, or do Kindle devices have the same return policy?",
+      "expected_output": "The policy distinguishes Kindle Books from Amazon digital devices. Kindle Books are eligible for a refund for accidental orders only, and the request must be made within seven days of purchase by following the prescribed steps. Echo and Alexa devices, Fire TV Stick, Kindle E-Readers, and Amazon accessories for those devices have a different rule: they are eligible for seven-day replacement only. The device row refers customers to Amazon Device Replacement Policies for warranty-related information. The seven-day Kindle Books refund rule should not be treated as a general return right for all digital devices.",
+      "category": "returns",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "202111910",
+          "doc_title": "Amazon.in Returns Policy",
+          "heading_path": [
+            "Amazon.in Returns Policy",
+            "Amazon Digital Devices"
+          ],
+          "chunk_ids": [
+            "e3457f8d-fec7-5172-8c44-8248c984f0ba"
+          ]
+        }
+      ],
+      "notes": "single-chunk paraphrase; 1 chunk(s); Contrasts two digital-device policy rows in one chunk."
+    },
+    {
+      "id": "q004",
+      "question": "Are customized products returnable if the customization is wrong or the item arrives damaged?",
+      "expected_output": "Customizable products are generally marked non-returnable because of their customized nature. However, the policy provides an exception when the delivered item is damaged, defective, or has the wrong customization. In those cases, Amazon states that a full refund may be provided, as applicable, and it may contact the customer to verify the damage or defect before issuing the refund. The customer may also request a refund through an A-to-Z Guarantee claim for these items. The ordinary non-returnable label therefore does not remove the stated exception for delivery problems.",
+      "category": "returns",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "202111910",
+          "doc_title": "Amazon.in Returns Policy",
+          "heading_path": [
+            "Amazon.in Returns Policy",
+            "Customizable Products"
+          ],
+          "chunk_ids": [
+            "58757c42-151f-558a-928c-326eaf543f56"
+          ]
+        }
+      ],
+      "notes": "single-chunk paraphrase; 1 chunk(s); Edge case: non-returnable customized product with wrong customization/damage exception."
+    },
+    {
+      "id": "q005",
+      "question": "I received an Amazon gift; can I return it without asking the giver for their order number?",
+      "expected_output": "A gift recipient can use either the order number or a gift receipt. To use the order number, open the Gift Returns Center, sign in or create an account if prompted, enter the order number, select the item and a return reason, and follow the instructions. Alternatively, the gift giver can share the gift-receipt link by email, chat, or SMS; opening it provides the return or replacement option. For an eligible refund, the money is initiated to the gift giver after the return package is received and processed. Gift recipients who cannot complete the return can contact Amazon for assistance.",
+      "category": "returns",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "GMTDJ6XPUMN7NWNB",
+          "doc_title": "Return a Gift",
+          "heading_path": [
+            "Return a Gift"
+          ],
+          "chunk_ids": [
+            "99871a0c-8ada-51ba-92b0-57a85245d65e"
+          ]
+        }
+      ],
+      "notes": "single-chunk paraphrase; 1 chunk(s); Gift-recipient pathway and refund-recipient nuance."
+    },
+    {
+      "id": "q006",
+      "question": "What kinds of problems count as a damaged or defective product, and what happens if a replacement is unavailable?",
+      "expected_output": "Examples include a product that does not work, visible cuts or dents, broken parts, leakage or a broken seal, missing parts or accessories, a different size or colour, an item that does not match its description, an expired product, or a damaged box. Eligible items can be returned or replaced within the return window shown on the product detail page. Replacement or exchange depends on availability. If the selected replacement is out of stock, the customer can return the product and a refund will be generated instead. Different processes apply to Amazon-fulfilled and Marketplace-seller items.",
+      "category": "returns",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "GQHC9JYSMPRP39RH",
+          "doc_title": "Damaged or Defective Item",
+          "heading_path": [
+            "Damaged or Defective Item",
+            "(continued)"
+          ],
+          "chunk_ids": [
+            "82b136aa-1810-5dfc-a841-70990eed956c",
+            "64c58f0d-8733-5d08-95dd-68383729e09f"
+          ]
+        },
+        {
+          "doc_id": "TBm6pfcsyU5euyWxzE",
+          "doc_title": "Amazon Bazaar: Damaged, defective or wrong product FAQs",
+          "heading_path": [
+            "Amazon Bazaar: Damaged, defective or wrong product FAQs",
+            "What qualifies as damaged, defective, or wrong products?"
+          ],
+          "chunk_ids": [
+            "c97d7f53-5bba-5286-a13b-681ecae60aaf"
+          ]
+        }
+      ],
+      "notes": "multi-chunk same-topic; 3 chunk(s); Synthesizes damage/wrong-item definitions with replacement availability and the refund fallback when replacement stock is unavailable."
+    },
+    {
+      "id": "q007",
+      "question": "How do I return an Amazon Bazaar item and then check whether its refund is moving?",
+      "expected_output": "For an Amazon Delivered Bazaar order, open Orders in the app menu, tap Return item, enter the reason and any requested details, and continue. Choose the refund mechanism and select a pickup address, date, and time. Some items do not show a return option because they are not returnable; some returns may require you to ship the item yourself instead of using pickup. After initiating the return, open the order in Orders and select View Return/Refund Status to reach the refund tracker. The status is visible only for orders on which a return has been initiated.",
+      "category": "returns",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "TTKW34ninG8NSyinFN",
+          "doc_title": "Amazon Bazaar: How to schedule a return?",
+          "heading_path": [
+            "Amazon Bazaar: How to schedule a return?",
+            "To return an item you have ordered, which is ‘Amazon Delivered’:"
+          ],
+          "chunk_ids": [
+            "8b1960cc-ea41-52e1-a052-04886ca819bd"
+          ]
+        },
+        {
+          "doc_id": "TXiZQU62019u6qnRRc",
+          "doc_title": "Amazon Bazaar: How to check the status of refund?",
+          "heading_path": [
+            "Amazon Bazaar: How to check the status of refund?"
+          ],
+          "chunk_ids": [
+            "4192f775-ccb9-53b7-9bfb-115ba57c688e"
+          ]
+        }
+      ],
+      "notes": "multi-chunk same-topic; 2 chunk(s); Combines Bazaar return initiation with the Bazaar refund tracker."
+    },
+    {
+      "id": "q008",
+      "question": "If a product has a warranty issue, how can I find its service centre and what resolution can the brand offer?",
+      "expected_output": "Open your Profile or Returns & Orders, go to Your Orders, and select the item to open its order details. Choose Get Product Support, then Available Support options under Warranty claims and Repairs. In the Warranty section, open Service Centres to see the list available in your location. The brand can help troubleshoot defects or performance issues covered by its warranty. You can contact it by phone or email; if the issue is not resolved remotely, you may need to visit a service centre. The brand determines the available resolution under its warranty policy, which may include repair or replacement.",
+      "category": "returns",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "TlK1fdW161vrTDsknx",
+          "doc_title": "Amazon.in Service Centre Replacement Policy - FAQ",
+          "heading_path": [
+            "Amazon.in Service Centre Replacement Policy - FAQ",
+            "9. How do I access the Get Product Support Page?"
+          ],
+          "chunk_ids": [
+            "83c2c08e-1389-5e7c-b334-9393dbad2c50"
+          ]
+        },
+        {
+          "doc_id": "TlK1fdW161vrTDsknx",
+          "doc_title": "Amazon.in Service Centre Replacement Policy - FAQ",
+          "heading_path": [
+            "Amazon.in Service Centre Replacement Policy - FAQ",
+            "6. How will the Brand/Service Centre assist me?"
+          ],
+          "chunk_ids": [
+            "827f270b-8a44-54f3-86c3-f36e85d1918e"
+          ]
+        }
+      ],
+      "notes": "multi-chunk same-topic; 2 chunk(s); Multi-step support lookup plus brand-side resolution options."
+    },
+    {
+      "id": "q009",
+      "question": "For an Amazon Bazaar return, which refund method and processing time should I expect?",
+      "expected_output": "The Bazaar return instructions let you choose the refund mechanism while scheduling an eligible return. Once the returned product reaches the seller, a prepaid-order refund goes to the original payment method; the stated timelines are up to four hours for Amazon Pay Balance and up to five working days for a UPI-linked bank account. For Pay on Delivery orders, you may choose Amazon Pay Balance, with a timeline of up to four hours, or a bank refund through NEFT, which can take up to five working days. You can check progress from the relevant order using View Return/Refund Status.",
+      "category": "returns",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "TTKW34ninG8NSyinFN",
+          "doc_title": "Amazon Bazaar: How to schedule a return?",
+          "heading_path": [
+            "Amazon Bazaar: How to schedule a return?",
+            "To return an item you have ordered, which is ‘Amazon Delivered’:"
+          ],
+          "chunk_ids": [
+            "8b1960cc-ea41-52e1-a052-04886ca819bd"
+          ]
+        },
+        {
+          "doc_id": "TmucS4GOt1zTjOcOT0",
+          "doc_title": "Amazon Bazaar: Refund Policy",
+          "heading_path": [
+            "Amazon Bazaar: Refund Policy"
+          ],
+          "chunk_ids": [
+            "fca4ba9a-0902-5b76-b8ee-ab6686d76f9a"
+          ]
+        }
+      ],
+      "notes": "multi-chunk cross-topic; 2 chunk(s); Return workflow joined to Bazaar refund methods and timelines."
+    },
+    {
+      "id": "q010",
+      "question": "How do I add a bank account for a refund, and can I use another person’s account?",
+      "expected_output": "For a website refund, open Your Orders, select the order, choose Return or Replacement items, then select Refund to your bank account, Choose a bank account, and Add a new bank account. Eligible Pay on Delivery refunds can also be managed through the Rufus icon in the Amazon app by searching for Bank Account and opening Manage Bank Account. The bank-account name must exactly match the name on your Amazon account, and refunds can only be requested to an account in your own name; third-party bank accounts are not permitted. Amazon Pay Later refunds depend on whether an installment has already been paid.",
+      "category": "returns",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "G5PG8UG3E7SHGKA6",
+          "doc_title": "About Refunds",
+          "heading_path": [
+            "About Refunds",
+            "Bank account for Refund"
+          ],
+          "chunk_ids": [
+            "6820f905-e9ff-553c-a401-b2e1f5b6f187"
+          ]
+        },
+        {
+          "doc_id": "GE3J84ZCP2ENRR63",
+          "doc_title": "Manage Bank Account for Refunds",
+          "heading_path": [
+            "Manage Bank Account for Refunds"
+          ],
+          "chunk_ids": [
+            "705263ab-85ec-5542-9d5b-2dc9dbc2d71a"
+          ]
+        }
+      ],
+      "notes": "multi-chunk same-topic; 2 chunk(s); Combines setup steps, ownership restriction, and Pay Later refund context."
+    },
+    {
+      "id": "q011",
+      "question": "What payment options are available when an order is Pay on Delivery?",
+      "expected_output": "Pay on Delivery orders can be paid using cash or digital options such as Paylink or UPI Scan & Pay. The option may be offered for items fulfilled by Amazon, for Prime-eligible customers, and for some seller-fulfilled items, but availability is at Amazon’s sole discretion. It is therefore not guaranteed for every item or customer. The available payment method can depend on the specific order, and the Pay on Delivery option may not appear even when a customer has used it before. Check the payment options shown for the order rather than assuming that Pay on Delivery will be available.",
+      "category": "payments",
+      "difficulty": "easy",
+      "sources": [
+        {
+          "doc_id": "202054820",
+          "doc_title": "About Pay on Delivery",
+          "heading_path": [
+            "About Pay on Delivery",
+            "Pay on Delivery"
+          ],
+          "chunk_ids": [
+            "fabdd856-cf45-5ddc-99d5-8ba182bca35a"
+          ]
+        }
+      ],
+      "notes": "single-chunk direct; 1 chunk(s); Direct payment-method explanation and availability limitation."
+    },
+    {
+      "id": "q012",
+      "question": "How do I pay the delivery agent by UPI Scan & Pay when my package arrives?",
+      "expected_output": "Ask the delivery associate to display the UPI QR code for your shipment from the Amazon Delivery Associate app. Before paying, verify that the order amount and Amazon Pay logo are visible on the QR page. Scan the code using Amazon Scan & Pay or another UPI payment instrument, while maintaining a safe distance. Enter your UPI PIN to authorize the payment. After the payment succeeds, you will receive a confirmation message. These steps describe the digital payment process at the doorstep for the shipment.",
+      "category": "payments",
+      "difficulty": "easy",
+      "sources": [
+        {
+          "doc_id": "202054820",
+          "doc_title": "About Pay on Delivery",
+          "heading_path": [
+            "About Pay on Delivery",
+            "Paying for your Order Digitally",
+            "C. Paying at doorstep during delivery using Scan & Pay"
+          ],
+          "chunk_ids": [
+            "29d02783-e843-5267-a4f3-96a64e58f831"
+          ]
+        }
+      ],
+      "notes": "single-chunk direct; 1 chunk(s); Direct doorstep payment steps with QR verification detail."
+    },
+    {
+      "id": "q013",
+      "question": "Why might a Pay on Delivery order include a fee, and can I get that fee back after shipment?",
+      "expected_output": "A convenience or handling fee may be applied to Pay on Delivery orders to cover handling costs. It applies irrespective of the payment mode and is non-refundable once the order has shipped. When one order contains multiple items, the fee is distributed among them in proportion to their item values. The fee applies to both Prime and non-Prime members. Pay on Delivery itself is not available for every PIN code, because availability depends on courier-service limitations; the product detail page shows the limit for a specific order. The help text also says Pay on Delivery is unavailable for international customers.",
+      "category": "payments",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "202054820",
+          "doc_title": "About Pay on Delivery",
+          "heading_path": [
+            "About Pay on Delivery",
+            "Pay on Delivery Fee"
+          ],
+          "chunk_ids": [
+            "5cdff3bb-d367-5747-bd29-092396a6aa9e"
+          ]
+        }
+      ],
+      "notes": "single-chunk paraphrase; 1 chunk(s); Fee rationale, non-refundable condition, apportionment, and availability constraints."
+    },
+    {
+      "id": "q014",
+      "question": "My UPI account was debited, but the merchant did not receive the payment. What should I do?",
+      "expected_output": "Check the transaction details on the Transactions page on the Amazon app homepage. The help page says that when your account has been debited but the merchant has not received the funds, the money will be credited back to your account within three to five working days. If the payment has not completed successfully, you can also raise a complaint from the transaction history page. Keep the transaction entry available so you can identify the payment when checking its status or raising the complaint. The stated three-to-five-working-day period applies to the return of funds in this failed-payment situation.",
+      "category": "payments",
+      "difficulty": "easy",
+      "sources": [
+        {
+          "doc_id": "202212990",
+          "doc_title": "Unified Payment Interface (UPI) - FAQs",
+          "heading_path": [
+            "Unified Payment Interface (UPI) - FAQs",
+            "What can I do if my money was deducted but the merchant did not receive money?"
+          ],
+          "chunk_ids": [
+            "6863de2d-0243-58fb-baf0-9596441e7827"
+          ]
+        }
+      ],
+      "notes": "single-chunk direct; 1 chunk(s); Failed UPI payment timeline and complaint route."
+    },
+    {
+      "id": "q015",
+      "question": "Does the free-delivery offer on a Fulfilled by Amazon purchase also cover my next orders?",
+      "expected_output": "After purchasing a Fulfilled by Amazon item, the promotion provides free standard delivery on subsequent eligible Fulfilled by Amazon orders for the next four hours. It excludes Amazon Pantry and seller-fulfilled items, so those purchases do not qualify under the stated offer. The promotion applies across payment methods and standard-delivery orders, but faster delivery speeds still carry charges. Once the four-hour offer window ends, applicable delivery fees resume. The terms also describe the offer as subject to change or termination and state that cancelling the order that triggered the promotion can remove eligibility in specified circumstances.",
+      "category": "payments",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "GETBNKYH8CDWD8YU",
+          "doc_title": "Free Shipping on Subsequent Orders",
+          "heading_path": [
+            "Free Shipping on Subsequent Orders",
+            "What items are eligible for this promotion?"
+          ],
+          "chunk_ids": [
+            "5518bc35-19fe-53f0-98f0-aa004cd09471"
+          ]
+        },
+        {
+          "doc_id": "GETBNKYH8CDWD8YU",
+          "doc_title": "Free Shipping on Subsequent Orders",
+          "heading_path": [
+            "Free Shipping on Subsequent Orders",
+            "What is the promotion?"
+          ],
+          "chunk_ids": [
+            "30ecfed3-ea17-5691-9cd7-6dec9973c059"
+          ]
+        }
+      ],
+      "notes": "multi-chunk same-topic; 2 chunk(s); Combines offer duration, eligible items, standard-speed limitation, and exclusions."
+    },
+    {
+      "id": "q016",
+      "question": "What happens if I deregister Amazon Pay UPI and later want to use it again?",
+      "expected_output": "In the Amazon app, open the Amazon Pay icon, select Amazon Pay UPI, choose More options, and tap De-register. Deregistration deletes all of your Amazon Pay UPI IDs and unlinks the bank accounts connected to Amazon Pay UPI. The help page expressly says that you can set up Amazon Pay UPI again using the same bank account. This is not described as a temporary pause that preserves the existing UPI IDs: the IDs are deleted and the linked accounts are unlinked when you deregister. The steps are performed from the Amazon app.",
+      "category": "payments",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "202212990",
+          "doc_title": "Unified Payment Interface (UPI) - FAQs",
+          "heading_path": [
+            "Unified Payment Interface (UPI) - FAQs",
+            "How do I de-register my Amazon Pay UPI ID?"
+          ],
+          "chunk_ids": [
+            "d094e862-c3ed-5c5f-b41e-6cb23499fb68"
+          ]
+        }
+      ],
+      "notes": "single-chunk paraphrase; 1 chunk(s); Consequence-focused UPI deregistration and re-enrolment."
+    },
+    {
+      "id": "q017",
+      "question": "I returned an item bought on EMI; where does the refund go and who handles early loan closure?",
+      "expected_output": "The refund treatment depends on whether an installment has been paid. If no installment has been paid, the total order value is credited to the Amazon Pay Later limit. If a payment has already been made, the paid amount is credited back to the bank account and the credit limit is reinstated. Where an EMI has already been paid, the amount paid as EMI is refunded to the credit card and the loan is cancelled. For closure details, Bajaj Finserv BFL Card customers are directed to Bajaj Finserv; customers using another credit card should contact the issuing bank, which may charge nominal pre-closure fees.",
+      "category": "payments",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "G5PG8UG3E7SHGKA6",
+          "doc_title": "About Refunds",
+          "heading_path": [
+            "About Refunds",
+            "Bank account for Refund"
+          ],
+          "chunk_ids": [
+            "6820f905-e9ff-553c-a401-b2e1f5b6f187"
+          ]
+        },
+        {
+          "doc_id": "G5PG8UG3E7SHGKA6",
+          "doc_title": "About Refunds",
+          "heading_path": [
+            "About Refunds",
+            "Refunds for products purchased with EMI plans",
+            "EMI closure Details:"
+          ],
+          "chunk_ids": [
+            "1c32bda3-c50c-5c17-87ac-d695348455b4"
+          ]
+        }
+      ],
+      "notes": "multi-chunk cross-topic; 2 chunk(s); Combines refund treatment for EMI payments with lender/card closure instructions."
+    },
+    {
+      "id": "q018",
+      "question": "After Amazon receives my returned or cancelled package, how is the refund initiated and where is it sent?",
+      "expected_output": "For Amazon.in orders, a refund is initiated after Amazon receives the returned package. The help page says refund requests are processed by Amazon within 13 days of successful pickup; this is the processing period for the request, not a promise that every payment method will show the credit at the same instant. For prepaid transactions, the refund is issued to the original payment method. For Pay on Delivery orders, it is issued to a bank account or as Amazon Pay balance. The final credit time depends on the refund method, so use the method-specific timeline after Amazon initiates the refund.",
+      "category": "refunds",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "202111770",
+          "doc_title": "Amazon.in Refund Policy",
+          "heading_path": [
+            "Amazon.in Refund Policy"
+          ],
+          "chunk_ids": [
+            "67cb247b-33e9-5f87-9277-afa384a509fe"
+          ]
+        }
+      ],
+      "notes": "single-chunk direct; 1 chunk(s); Separates refund initiation/request processing from method-specific credit time."
+    },
+    {
+      "id": "q019",
+      "question": "My order is marked undeliverable. Why might that happen, and how will Amazon refund me?",
+      "expected_output": "An order can be marked undeliverable when the recipient is unavailable after multiple attempts, the address or PIN code does not match the area, the recipient refuses delivery, or the package is damaged in transit. Other reasons include quality issues, an unreadable address label, severe weather, local contingencies, a dog-related driver-safety concern, or the absence of a safe delivery location or access code. Amazon says it will refund the original payment method once it receives the item. You can track the package or check the refund status through the order-related tracking options.",
+      "category": "refunds",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "GCC7G9HKYQBZT5FX",
+          "doc_title": "Undeliverable Packages",
+          "heading_path": [
+            "Undeliverable Packages"
+          ],
+          "chunk_ids": [
+            "9da01c15-f3b2-54bc-afed-705c44492f1f"
+          ]
+        }
+      ],
+      "notes": "single-chunk paraphrase; 1 chunk(s); Combines common undeliverable causes with the refund trigger."
+    },
+    {
+      "id": "q020",
+      "question": "When can I make an A-to-z Guarantee claim against a Marketplace seller?",
+      "expected_output": "The A-to-z Guarantee applies to physical goods sold and shipped by a third-party seller on Amazon.in. You must contact the seller through your Amazon account and wait 48 hours for a reply before qualifying to request a claim. For a delivery issue, the package must remain unreceived and three days must have passed since the estimated delivery date, or tracking must show a delivery confirmation, whichever is sooner. For an item-condition issue, the item must be damaged, defective, or not as described, and you must have returned it under the Amazon.in Returns Policy but not received the correct refund.",
+      "category": "refunds",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "GQ37ZCNECJKTFYQV",
+          "doc_title": "What is the A-to-z Guarantee?",
+          "heading_path": [
+            "What is the A-to-z Guarantee?",
+            "What is Amazon’s A-to-z Guarantee?"
+          ],
+          "chunk_ids": [
+            "0822e1c4-7584-5037-8ade-148e2ef1de2f"
+          ]
+        },
+        {
+          "doc_id": "GQ37ZCNECJKTFYQV",
+          "doc_title": "What is the A-to-z Guarantee?",
+          "heading_path": [
+            "What is the A-to-z Guarantee?",
+            "A-to-z Guarantee eligibility"
+          ],
+          "chunk_ids": [
+            "5b1f213f-9b3f-545f-a839-4dad3eb1e9a9"
+          ]
+        }
+      ],
+      "notes": "multi-chunk cross-topic; 2 chunk(s); A-to-z overview plus account-topic eligibility conditions and item/delivery branches."
+    },
+    {
+      "id": "q021",
+      "question": "Where can I see whether Amazon has decided my A-to-z refund claim?",
+      "expected_output": "Open Your Orders and locate the relevant order in the orders list. Select View Order Details, then choose Problem with Order. The current claim status appears under Refund Request Status. The help page says that reviewing a request can take up to one week. Amazon will notify you of its decision using the email address associated with your account. This page is specifically about viewing an A-to-z refund request; it is not the general refund tracker for every ordinary return. Use the order associated with the claim so the Refund Request Status section corresponds to the correct request.",
+      "category": "refunds",
+      "difficulty": "easy",
+      "sources": [
+        {
+          "doc_id": "TEWCX362qD5v2T4pN3",
+          "doc_title": "View the Request Status of an A-to-z Refund",
+          "heading_path": [
+            "View the Request Status of an A-to-z Refund"
+          ],
+          "chunk_ids": [
+            "a943325a-3fc2-5714-a281-2835c680a998"
+          ]
+        }
+      ],
+      "notes": "single-chunk direct; 1 chunk(s); Direct A-to-z claim-status navigation and review-time note."
+    },
+    {
+      "id": "q022",
+      "question": "If an order becomes undeliverable, will the refund follow the same payment rules as a normal returned order?",
+      "expected_output": "For an undeliverable package, Amazon says it will refund the original payment method once the item is received back. The general Amazon.in refund policy also says a refund for a returned or cancelled order is initiated after Amazon receives the returned package, with the request processed within 13 days of successful pickup. For prepaid orders, the refund goes to the original payment method; for Pay on Delivery orders, it goes to a bank account or Amazon Pay balance. The undeliverable-package guidance identifies the trigger, while the general refund policy explains the ordinary payment-method distinction.",
+      "category": "refunds",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "202111770",
+          "doc_title": "Amazon.in Refund Policy",
+          "heading_path": [
+            "Amazon.in Refund Policy"
+          ],
+          "chunk_ids": [
+            "67cb247b-33e9-5f87-9277-afa384a509fe"
+          ]
+        },
+        {
+          "doc_id": "GCC7G9HKYQBZT5FX",
+          "doc_title": "Undeliverable Packages",
+          "heading_path": [
+            "Undeliverable Packages"
+          ],
+          "chunk_ids": [
+            "9da01c15-f3b2-54bc-afed-705c44492f1f"
+          ]
+        }
+      ],
+      "notes": "multi-chunk same-topic; 2 chunk(s); Synthesizes the undeliverable-package refund trigger with general refund method rules."
+    },
+    {
+      "id": "q023",
+      "question": "How can I check, withdraw, or appeal an A-to-z refund request?",
+      "expected_output": "To check the claim, open Your Orders, select View Order Details for the order, then choose Problem with Order; the Refund Request Status section shows the current status, and review can take up to one week. To withdraw it, choose withdraw request, enter comments, and submit. If the refund request is denied, you may appeal within 30 calendar days of the decision. For Amazon Business damaged, defective, or wrong items, inform the seller within seven days of receipt; Amazon may also require seller contact and a 48-hour wait before a refund request.",
+      "category": "refunds",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "GSZAYH7K2C2NVNC9",
+          "doc_title": "Request an A-to-Z Guarantee Refund",
+          "heading_path": [
+            "Request an A-to-Z Guarantee Refund",
+            "To cancel or Reverse an A-to-Z Guarantee Refund"
+          ],
+          "chunk_ids": [
+            "4f4c1843-3085-5187-869c-08fd64a56ae1"
+          ]
+        },
+        {
+          "doc_id": "TEWCX362qD5v2T4pN3",
+          "doc_title": "View the Request Status of an A-to-z Refund",
+          "heading_path": [
+            "View the Request Status of an A-to-z Refund"
+          ],
+          "chunk_ids": [
+            "a943325a-3fc2-5714-a281-2835c680a998"
+          ]
+        }
+      ],
+      "notes": "multi-chunk same-topic; 2 chunk(s); Combines withdrawal/appeal steps with claim-status review timing and seller-contact prerequisite."
+    },
+    {
+      "id": "q024",
+      "question": "What does Amazon’s 100% Purchase Protection promise cover at a high level?",
+      "expected_output": "Amazon.in describes its Purchase Protection commitment as providing genuine products, secure payments, and easy returns for items bought on the site. Sellers listing products on Amazon.in are required to enter an agreement to sell only genuine products. The help page also highlights the importance of customer privacy and says Amazon works to keep customer information secure. This overview describes the broad commitments rather than a detailed claim process or a guarantee that every product has an identical return policy. For a specific item or issue, the applicable product and help-page policy still provides the relevant conditions.",
+      "category": "general",
+      "difficulty": "easy",
+      "sources": [
+        {
+          "doc_id": "201083470",
+          "doc_title": "100% Purchase Protection",
+          "heading_path": [
+            "Overview"
+          ],
+          "chunk_ids": [
+            "6d7e258f-f8ee-546e-83b8-78b3a65d45f4"
+          ]
+        }
+      ],
+      "notes": "single-chunk direct; 1 chunk(s); High-level protection, seller authenticity commitment, and privacy statement."
+    },
+    {
+      "id": "q025",
+      "question": "How can I tell whether an Amazon listing includes a downloadable GST invoice?",
+      "expected_output": "There are three places to check. On the product detail page, look for GST invoice text beneath the delivery estimate or the Add to Cart button. On the offer listings page, look for GST invoice text beneath the seller’s name. In search results, use the GST invoice filter to display only items that have a downloadable invoice. The help page also notes that account administrators can discourage requisitioners from buying products without a GST invoice by creating a buying policy that marks those items as restricted.",
+      "category": "general",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "202117580",
+          "doc_title": "Identify items that come with a GST invoice",
+          "heading_path": [
+            "Identify items that come with a GST invoice"
+          ],
+          "chunk_ids": [
+            "cf77a332-4417-5b76-90da-f0b03c74f14e"
+          ]
+        }
+      ],
+      "notes": "single-chunk paraphrase; 1 chunk(s); Paraphrases the three discovery routes and business-admin restriction option."
+    },
+    {
+      "id": "q026",
+      "question": "What should I inspect on a tamper-evident delivery seal before accepting a package?",
+      "expected_output": "Check that each seal has nine tamper-evident cuts and that none are torn. Each seal should also have four heat-sensitive ink spots, all white; if any spot appears pink, the shipment must be rejected. Compare the two seals and confirm that their barcodes match, including the sptpXXXXXX code. Finally, feel the code printed on the right side of the seal: it should be slightly raised. These are the inspection checks listed in the secure-seal guidance. A pink spot is an explicit rejection condition, not merely a cosmetic variation to ignore.",
+      "category": "general",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "G7E84JZEZ3YFZAAD",
+          "doc_title": "Secured Delivery with Tamper-Evident Packaging",
+          "heading_path": [
+            "Secured Delivery with Tamper-Evident Packaging",
+            "About Secure seal",
+            "How to check the seal:"
+          ],
+          "chunk_ids": [
+            "eda0b1ab-66dc-505b-90c3-fbe1170ef2e4"
+          ]
+        }
+      ],
+      "notes": "single-chunk paraphrase; 1 chunk(s); Security-check question centered on physical seal details and rejection exception."
+    },
+    {
+      "id": "q027",
+      "question": "Can I gift-wrap an item in my Amazon cart, and how much does the option cost?",
+      "expected_output": "Gift wrapping is available for items fulfilled by Amazon. You can select the “This will be a gift” box next to the item in your shopping cart, or check “Ordering a gift?” during checkout. The gift options are displayed on the Delivery & Payment page. Products that are eligible for the service can be gift-wrapped for ₹30. The help page does not say that every item qualifies, so the option should be treated as dependent on product eligibility and Amazon fulfilment rather than as a universal add-on for all cart items.",
+      "category": "general",
+      "difficulty": "easy",
+      "sources": [
+        {
+          "doc_id": "GDF5PQP4Z6SUH4CQ",
+          "doc_title": "Ordering with Amazon - FAQ",
+          "heading_path": [
+            "Ordering with Amazon - FAQ",
+            "How to place gift orders?"
+          ],
+          "chunk_ids": [
+            "954afa9e-b2a7-5144-adf9-f64622703905"
+          ]
+        }
+      ],
+      "notes": "single-chunk direct; 1 chunk(s); Gift-wrap availability, selection points, price, and eligibility constraint."
+    },
+    {
+      "id": "q028",
+      "question": "How does the free-shipping promotion for later orders work, and which purchases are excluded?",
+      "expected_output": "The offer gives eligible customers free standard delivery on subsequent Fulfilled by Amazon orders during a four-hour window. The offer terms specify that it excludes Amazon Pantry, Seller Fulfilled items, Amazon Business, and certain other named services; seller-fulfilled delivery charges are set by the seller and shown on product and checkout pages. Faster options such as same-day, morning, one-day, and two-day delivery remain chargeable during the offer. The terms also state that cancelling the qualifying order can end the promotion in specified circumstances, and that the offer may be changed or terminated at Amazon’s discretion.",
+      "category": "general",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "GETBNKYH8CDWD8YU",
+          "doc_title": "Free Shipping on Subsequent Orders",
+          "heading_path": [
+            "Free Shipping on Subsequent Orders",
+            "What is the promotion?"
+          ],
+          "chunk_ids": [
+            "30ecfed3-ea17-5691-9cd7-6dec9973c059"
+          ]
+        },
+        {
+          "doc_id": "TTBDusCaz9zeoYnVOC",
+          "doc_title": "Free Shipping on Subsequent Orders - Terms and conditions.",
+          "heading_path": [
+            "Free Shipping on Subsequent Orders - Terms and conditions.",
+            "Terms and Conditions",
+            "(continued)"
+          ],
+          "chunk_ids": [
+            "fe64706c-fc6c-5187-867a-6d1dd1d115ef"
+          ]
+        }
+      ],
+      "notes": "multi-chunk cross-topic; 2 chunk(s); Combines the basic four-hour offer with detailed exclusions and terms."
+    },
+    {
+      "id": "q029",
+      "question": "My package says delivered, but I cannot find it. How quickly must I report this to Amazon?",
+      "expected_output": "Use the self-service option in your Amazon account to submit a query when the tracking page says the package was delivered but you have not received it. The help page asks customers to report the issue within seven days from the delivery date so Amazon can take timely action. Queries submitted after seven days are not eligible for rescue under this process. Pay on Delivery orders are also not eligible for rescue; the guidance says to place a new order instead. These restrictions apply to this delivered-but-not-received rescue process, so do not assume that every order type follows it.",
+      "category": "shipping",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "GCU8BWGTQNJKQEBS",
+          "doc_title": "Order shows as ‘Delivered’ but Not Received – Frequently Asked Questions",
+          "heading_path": [
+            "Order shows as ‘Delivered’ but Not Received – Frequently Asked Questions",
+            "My order says 'delivered', but I didn't receive it. What should I do?"
+          ],
+          "chunk_ids": [
+            "cd2769f6-f6fa-5c67-abe4-61fb380bbe2f"
+          ]
+        }
+      ],
+      "notes": "single-chunk paraphrase; 1 chunk(s); Time limit and POD exception for delivered-but-not-received rescue."
+    },
+    {
+      "id": "q030",
+      "question": "How do I submit a query when an Amazon order is marked delivered but has not arrived?",
+      "expected_output": "Go to Your Account and select Contact Us. Choose the item that is marked Delivered, describe the issue as Package not received, and follow the on-screen instructions until the Raise a Query option appears. Review the summary of the issue and select Submit. Amazon says it will investigate and keep you updated through your account. After submission, you should receive confirmation and a date by which the issue is expected to be resolved. The query-status information is available through Contact Us by selecting the same delivered item and describing the issue again.",
+      "category": "shipping",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "GCU8BWGTQNJKQEBS",
+          "doc_title": "Order shows as ‘Delivered’ but Not Received – Frequently Asked Questions",
+          "heading_path": [
+            "Order shows as ‘Delivered’ but Not Received – Frequently Asked Questions",
+            "How can I report a package that says delivered, but not received?"
+          ],
+          "chunk_ids": [
+            "6b410a67-1b4a-5b5b-a4cf-a167fff2dc1c"
+          ]
+        },
+        {
+          "doc_id": "GCU8BWGTQNJKQEBS",
+          "doc_title": "Order shows as ‘Delivered’ but Not Received – Frequently Asked Questions",
+          "heading_path": [
+            "Order shows as ‘Delivered’ but Not Received – Frequently Asked Questions",
+            "What happens after I submit a query? How can I check the status?"
+          ],
+          "chunk_ids": [
+            "418fb5b9-3736-5d53-82d6-08f5dfb20639"
+          ]
+        }
+      ],
+      "notes": "multi-chunk same-topic; 2 chunk(s); Combines query submission with confirmation and status-check path."
+    },
+    {
+      "id": "q031",
+      "question": "I received only part of my order or an empty package. How should I work out what is missing?",
+      "expected_output": "First check Your Orders because an entire item may have been shipped separately; open Track Package to see the separate shipment and delivery date. If the tracking details are unavailable or the package still cannot be found, contact Customer Support. If only a product part or accessory is missing, initiate a return through the Online Returns Center. If you ordered multiple quantities but received fewer, use the same return route; when different items were ordered together, the remaining items may be in another shipment. For an empty package, contact Customer Support for assistance.",
+      "category": "shipping",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "T0CMt12TNZSAlpqg8b",
+          "doc_title": "Find a Missing Item from Your Order",
+          "heading_path": [
+            "Find a Missing Item from Your Order"
+          ],
+          "chunk_ids": [
+            "8ea449d4-aadb-5b6b-b384-c82762542016"
+          ]
+        }
+      ],
+      "notes": "single-chunk paraphrase; 1 chunk(s); Covers separate-shipment checks, missing parts or quantities, and the empty-package escalation route."
+    },
+    {
+      "id": "q032",
+      "question": "If my promised Same-Day or One-Day delivery is late, what eligibility rules and refund should I know about?",
+      "expected_output": "Guaranteed delivery is offered only for eligible Prime items in select cities and PIN codes. You must order within the countdown shown on the product page and select the relevant delivery option at checkout; large appliances and furniture do not qualify for these express speeds. The guarantee concerns an attempted delivery by the promised date, and it may not apply if the customer is absent or collects the package later from a pickup store. If a qualifying Morning, Same-Day, One-Day, or Two-Day delivery is missed, Amazon automatically refunds the delivery charge to Amazon Pay balance. For Pay on Delivery, you first pay the full order cost and then receive the delivery refund.",
+      "category": "shipping",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "GTGBAWKHSRPLZDE8",
+          "doc_title": "Same-Day and Two-Day Delivery - Frequently Asked Questions",
+          "heading_path": [
+            "Same-Day and Two-Day Delivery - Frequently Asked Questions",
+            "6. What if I don't receive an item that was eligible for Same-Day Delivery or receive it late?"
+          ],
+          "chunk_ids": [
+            "ab3fac9b-f272-5eb4-ae74-d04934775ca1"
+          ]
+        },
+        {
+          "doc_id": "202085130",
+          "doc_title": "Terms and Conditions for Guaranteed Delivery",
+          "heading_path": [
+            "Terms and Conditions for Guaranteed Delivery",
+            "(continued)"
+          ],
+          "chunk_ids": [
+            "6650323a-a3d8-556a-a627-d069cbc9ca25"
+          ]
+        }
+      ],
+      "notes": "multi-chunk cross-topic; 2 chunk(s); Combines delivery-charge refund rule with Guaranteed Delivery eligibility conditions."
+    },
+    {
+      "id": "q033",
+      "question": "I received a package I do not recognize. What should I check before reporting it, and what details should I provide?",
+      "expected_output": "First confirm that the package was not a gift sent to you by checking with friends and family. If you establish that neither you nor anyone you know ordered it, report the package by contacting Amazon. The unwanted-package guidance asks you to provide the number of unwanted packages received, a tracking number from at least one package (visible on the shipping label), and any additional information that may help the investigation. It covers packages with a name missing or with a different name and address. Do not assume an unfamiliar package is unsolicited until you have checked whether it was a gift.",
+      "category": "shipping",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "TWc5BVeaQkU6jODP1i",
+          "doc_title": "Wrong Product Delivered",
+          "heading_path": [
+            "Wrong Product Delivered",
+            "8. What to do when I receive someone else’s order?"
+          ],
+          "chunk_ids": [
+            "4ca34ebe-602f-5d2b-93f9-76ac0c1ce4af"
+          ]
+        },
+        {
+          "doc_id": "Tz0OGMXx236DDyJBJ0",
+          "doc_title": "Received Someone Else's order",
+          "heading_path": [
+            "Received Someone Else's order",
+            "Unwanted Package:"
+          ],
+          "chunk_ids": [
+            "bedf4db2-9c87-58b5-8cd9-d457cab8b435"
+          ]
+        }
+      ],
+      "notes": "multi-chunk same-topic; 2 chunk(s); Combines the initial gift-check/report instruction with the information required for an unwanted-package investigation."
+    },
+    {
+      "id": "q034",
+      "question": "Can I print an invoice before an order ships, or change the billing or shipping address shown on it?",
+      "expected_output": "An invoice can be printed or downloaded once the order has shipped. Open Your Orders, select the order, open the dropdown next to Invoice, and choose Invoice 1. The name, billing address, shipping address, and amount shown on the invoice remain as they were when the order was placed; they cannot be changed during download. For an order with multiple shipments, the invoice can be downloaded only from the Amazon.in website on a desktop. The help page also lists orders that do not have a printable invoice, including orders not yet shipped and Seller Fulfilled orders.",
+      "category": "addresses",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "201894740",
+          "doc_title": "Print an Invoice",
+          "heading_path": [
+            "Print an Invoice"
+          ],
+          "chunk_ids": [
+            "4437b5ef-f63c-5804-9377-e97695d9cd49"
+          ]
+        }
+      ],
+      "notes": "single-chunk direct; 1 chunk(s); Invoice availability and immutable order-time billing/shipping details."
+    },
+    {
+      "id": "q035",
+      "question": "I placed an order with the wrong delivery address. Can I edit the address after checkout?",
+      "expected_output": "The shipping-speeds guidance says the shipping address cannot be modified after placing an order, and that a shipment cannot be expedited. A separate order-modification FAQ says shipping preferences can be changed in Your Account after ordering only while the order has not yet entered the shipping process. These are different controls: the ability to adjust shipping preferences is not permission to replace the shipping address. If the order has already been placed, the provided guidance does not offer a way to edit the destination address; the preference-change option is limited by the order’s shipping status.",
+      "category": "addresses",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "202084980",
+          "doc_title": "Shipping Speeds and Charges",
+          "heading_path": [
+            "Shipping Speeds and Charges",
+            "Fulfilled by Amazon and Prime Eligible Items"
+          ],
+          "chunk_ids": [
+            "fc4b341b-38d8-5b37-a370-23c187c977aa"
+          ]
+        },
+        {
+          "doc_id": "GDF5PQP4Z6SUH4CQ",
+          "doc_title": "Ordering with Amazon - FAQ",
+          "heading_path": [
+            "Ordering with Amazon - FAQ",
+            "Can I change or modify orders that are already placed?"
+          ],
+          "chunk_ids": [
+            "496c9109-9905-57a6-a68b-a6a6aa36e7b2"
+          ]
+        }
+      ],
+      "notes": "multi-chunk cross-topic; 2 chunk(s); Distinguishes immutable shipping address from limited post-order shipping-preference changes."
+    },
+    {
+      "id": "q036",
+      "question": "Can Same-Day Delivery be sent to an office address, and what determines whether my PIN code qualifies?",
+      "expected_output": "Same-Day and One/Two-Day delivery are available only in selected cities and eligible PIN codes, which you can check on the product detail page or at checkout. Same-Day Delivery is restricted to residential addresses, so an office or business-premises address is not eligible for that option. The wider Guaranteed Delivery terms also limit these options to Prime-eligible items in select cities and require you to place the order within the stated time window and select the delivery option at checkout. Large appliances and furniture are excluded from these express shipping options.",
+      "category": "addresses",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "202085130",
+          "doc_title": "Terms and Conditions for Guaranteed Delivery",
+          "heading_path": [
+            "Terms and Conditions for Guaranteed Delivery",
+            "(continued)"
+          ],
+          "chunk_ids": [
+            "6650323a-a3d8-556a-a627-d069cbc9ca25"
+          ]
+        },
+        {
+          "doc_id": "GTGBAWKHSRPLZDE8",
+          "doc_title": "Same-Day and Two-Day Delivery - Frequently Asked Questions",
+          "heading_path": [
+            "Same-Day and Two-Day Delivery - Frequently Asked Questions",
+            "3. Where can I get Same-Day Delivery?"
+          ],
+          "chunk_ids": [
+            "7d0448cc-2c6a-5fa0-bf8b-d16b013363dc"
+          ]
+        }
+      ],
+      "notes": "multi-chunk cross-topic; 2 chunk(s); Combines PIN-code/city coverage, residential-only Same-Day rule, and item/customer restrictions."
+    },
+    {
+      "id": "q037",
+      "question": "Where can I add delivery instructions, and are carriers required to follow them?",
+      "expected_output": "You can add instructions from Account Settings under Your Addresses, during checkout when choosing a delivery address, or after placing an order by opening the active order’s tracking window in Your Orders. The instructions are intended to help delivery associates locate the address and understand delivery preferences. Amazon says it will try to honour them whenever possible, but carriers cannot always meet every request, so they are not guaranteed. If you request unattended delivery, choose a safe place protected from weather and public view. Some orders are not eligible for unattended delivery.",
+      "category": "addresses",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "GXACUMY87XBGQ8FZ",
+          "doc_title": "Set Your Delivery Instructions",
+          "heading_path": [
+            "Set Your Delivery Instructions"
+          ],
+          "chunk_ids": [
+            "b886b5a6-6526-5bbb-ae44-f59e612466db"
+          ]
+        }
+      ],
+      "notes": "single-chunk paraphrase; 1 chunk(s); Multiple setup points and non-guaranteed execution/safe-place exception."
+    },
+    {
+      "id": "q038",
+      "question": "Why does Amazon say my email address is already in use when I try to add it to an account?",
+      "expected_output": "Amazon does not allow the same email address to be used for multiple Amazon accounts. If you try to use an email address that is already associated with another Amazon account, the system displays the “E-mail address already in use” error. The help text identifies the reason for the message but does not provide further recovery steps, such as how to release the address from the other account or merge accounts. The key constraint is one account per email address; trying the same address on a second account triggers the error.",
+      "category": "addresses",
+      "difficulty": "easy",
+      "sources": [
+        {
+          "doc_id": "T7fVvVo3XDuCvKDF8N",
+          "doc_title": "Manage an ‘E-mail address already in use’ Error",
+          "heading_path": [
+            "Manage an ‘E-mail address already in use’ Error"
+          ],
+          "chunk_ids": [
+            "66eed935-107e-5c1c-bd58-788ace9c0405"
+          ]
+        }
+      ],
+      "notes": "single-chunk direct; 1 chunk(s); Explains exact cause while avoiding unsupported account-recovery instructions."
+    },
+    {
+      "id": "q039",
+      "question": "How do I cancel an order that has not shipped yet, and when will the status update?",
+      "expected_output": "For orders marked Not Yet Shipped, Preparing for Shipment, or Order Received, open Your Orders and select View or Edit order. Choose Cancel Items, select the items to cancel, and click Request Cancellation. Amazon displays an immediate on-screen confirmation and sends an email within a few minutes; check the spam folder if it does not appear. The order status in Your Orders should change to Canceled, although this update may take one to two hours. The help page directs customers to the refund-status page for information about the refund after cancellation.",
+      "category": "cancellation",
+      "difficulty": "easy",
+      "sources": [
+        {
+          "doc_id": "202001140",
+          "doc_title": "Cancel Items and Orders",
+          "heading_path": [
+            "Cancel Items and Orders",
+            "Cancel Orders Before Shipping:"
+          ],
+          "chunk_ids": [
+            "b9471055-c987-5a1b-b4a8-8677a665a02e"
+          ]
+        }
+      ],
+      "notes": "single-chunk direct; 1 chunk(s); Direct pre-shipment cancellation steps and confirmation/status timing."
+    },
+    {
+      "id": "q040",
+      "question": "I bought from a Marketplace seller. Can Amazon cancel the order for the seller?",
+      "expected_output": "You can identify a seller-fulfilled order by seeing both Sold by [Seller Name] and Fulfilled by [Seller Name] in the order details. Because the seller manages its own inventory and shipping, Amazon cannot cancel the order on the seller’s behalf; you must work directly with the seller. For an order shipped by the seller, the cancellation request can be made from Your Orders within 30 minutes and, after that, up until the order ships. Open Your Orders, choose View order details, and select Cancel item to submit the request.",
+      "category": "cancellation",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "202001140",
+          "doc_title": "Cancel Items and Orders",
+          "heading_path": [
+            "Cancel Items and Orders",
+            "Cancelling Seller-Fulfilled Orders"
+          ],
+          "chunk_ids": [
+            "5917ea37-e2e0-501f-b2d7-4bed524c5792"
+          ]
+        }
+      ],
+      "notes": "single-chunk paraphrase; 1 chunk(s); Seller-fulfilled exception and 30-minute window, expressed from customer perspective."
+    },
+    {
+      "id": "q041",
+      "question": "What should I do if I want to cancel an order that is already out for delivery?",
+      "expected_output": "Open Your Orders and select the order. If a Request cancellation option is available, select it and proceed; the item will be returned to Amazon for a refund if it has already been paid for. If the cancellation request is unsuccessful or the order is already out for delivery, refuse to accept the package when the delivery associate arrives. The cancellation guidance says to request cancellation from the order’s tracking or delivery options where available. The package is returned automatically after refusal, and the refund is processed. Refund status can be checked in Your Transactions.",
+      "category": "cancellation",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "202001140",
+          "doc_title": "Cancel Items and Orders",
+          "heading_path": [
+            "Cancel Items and Orders",
+            "How to Request Cancellation:"
+          ],
+          "chunk_ids": [
+            "66d8ee65-3313-5019-89d9-80fb30412eb8"
+          ]
+        },
+        {
+          "doc_id": "GDF5PQP4Z6SUH4CQ",
+          "doc_title": "Ordering with Amazon - FAQ",
+          "heading_path": [
+            "Ordering with Amazon - FAQ",
+            "How to cancel orders?"
+          ],
+          "chunk_ids": [
+            "5b1b375b-880f-575c-bf0f-ac58a021202a"
+          ]
+        }
+      ],
+      "notes": "multi-chunk cross-topic; 2 chunk(s); Combines cancellation-stage guidance with the refund/return outcome for an already shipped or out-for-delivery package."
+    },
+    {
+      "id": "q042",
+      "question": "Can I cancel an Amazon Delivered order in the app after dispatch has started, and what about digital orders?",
+      "expected_output": "The app cancellation instructions allow cancellation only while the order has not entered the dispatch process. Open the Me tab, go to Your Orders, select the order, choose Cancel Item, and then select Cancel checked items. If the order has already moved beyond the eligible stage, the app instructions do not provide the same cancellation route. They also state explicitly that digital orders cannot be cancelled in the app. For Amazon Delivered orders that have not entered the shipping process, the separate Bazaar instructions similarly direct customers to Orders and Request cancellation, and advise refusing delivery if still contacted.",
+      "category": "cancellation",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "T2L2RCgFzJW2c4VBT1",
+          "doc_title": "Amazon Bazaar: How to cancel an order?",
+          "heading_path": [
+            "Amazon Bazaar: How to cancel an order?"
+          ],
+          "chunk_ids": [
+            "eedd1e39-e14e-55d2-9b36-c102b19713c9"
+          ]
+        },
+        {
+          "doc_id": "ThjacnIvsfeslM7LUX",
+          "doc_title": "Cancel an Order in the Amazon Shopping App",
+          "heading_path": [
+            "Cancel an Order in the Amazon Shopping App"
+          ],
+          "chunk_ids": [
+            "32ab7371-718e-5af7-a202-aec2c632dc7e"
+          ]
+        }
+      ],
+      "notes": "multi-chunk same-topic; 2 chunk(s); Combines app-stage restriction, digital-order exception, and Amazon Delivered cancellation path."
+    },
+    {
+      "id": "q043",
+      "question": "Why do some deliveries require a six-digit OTP, and how can I retrieve it safely?",
+      "expected_output": "Only selected Amazon.in products require a delivery OTP, including some high-value or selected items shipped by Amazon; it is not required for every order. The six-digit OTP is sent when the package is Out for Delivery, is valid until the end of that delivery day, and may be found in registered email, SMS, WhatsApp, or the order’s tracking details. Share it with the delivery associate in person only, not over the phone. If you cannot find it, ask the associate to resend it to your registered mobile number. The six-digit delivery OTP is different from the four-digit tracking PIN.",
+      "category": "orders",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "GXHYX22CS752PLE3",
+          "doc_title": "Secure Delivery with a One-Time Password",
+          "heading_path": [
+            "Secure Delivery with a One-Time Password",
+            "(continued)"
+          ],
+          "chunk_ids": [
+            "e932b45e-51b9-52f0-a391-439575ab0d27"
+          ]
+        }
+      ],
+      "notes": "single-chunk direct; 1 chunk(s); OTP applicability, validity, retrieval channels, and anti-disclosure guidance."
+    },
+    {
+      "id": "q044",
+      "question": "What can I do if a third-party seller’s order is marked delivered but I never received it?",
+      "expected_output": "For an item fulfilled by a third-party seller, contact the seller through Your Orders. Allow the seller up to three business days to respond by email. If the seller does not respond within that period, you can file a claim under the A-to-z Guarantee. The help page points customers to the A-to-z Guarantee resource for more information or to file the claim. This is the seller-fulfilled escalation route; it differs from simply checking a standard Amazon-delivered shipment. Keep the order details available so you can contact the correct seller from the order itself.",
+      "category": "orders",
+      "difficulty": "easy",
+      "sources": [
+        {
+          "doc_id": "GCU8BWGTQNJKQEBS",
+          "doc_title": "Order shows as ‘Delivered’ but Not Received – Frequently Asked Questions",
+          "heading_path": [
+            "Order shows as ‘Delivered’ but Not Received – Frequently Asked Questions",
+            "What if my order was sold and shipped by a third-party seller?"
+          ],
+          "chunk_ids": [
+            "b770646a-2aa5-51fd-b97e-d37112496851"
+          ]
+        }
+      ],
+      "notes": "single-chunk direct; 1 chunk(s); Seller-contact wait period and A-to-z escalation route."
+    },
+    {
+      "id": "q045",
+      "question": "Why might an order fail at checkout because of a payment issue, and what can I try next?",
+      "expected_output": "An order may fail for several reasons, including a payment decline, an out-of-stock item, a technical or internet problem, an undeliverable PIN code, a quantity limit, or processing delays when Amazon-fulfilled and seller-fulfilled items are combined. For a declined payment, Amazon says your bank cannot share the reason with Amazon, so contact the bank directly. Possible causes include incorrect card details, a timed-out UPI payment, a card blocked for online transactions, a bank outage, or a security rule. You can retry the current payment method or choose Change Payment Method beside the order and confirm another method.",
+      "category": "orders",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "GDF5PQP4Z6SUH4CQ",
+          "doc_title": "Ordering with Amazon - FAQ",
+          "heading_path": [
+            "Ordering with Amazon - FAQ",
+            "Why am I unable to place orders?"
+          ],
+          "chunk_ids": [
+            "ec686c1f-9366-5886-97ca-568f6624ab5c"
+          ]
+        },
+        {
+          "doc_id": "GF8B8BP3Q4HQADU8",
+          "doc_title": "Resolve a Declined Payment",
+          "heading_path": [
+            "Resolve a Declined Payment",
+            "How can I resolve a declined payment?"
+          ],
+          "chunk_ids": [
+            "4fe0a19e-ca5e-5ff2-b65e-73912a92c485"
+          ]
+        }
+      ],
+      "notes": "multi-chunk cross-topic; 2 chunk(s); Combines order-placement failure reasons with payment-decline diagnosis and retry steps."
+    },
+    {
+      "id": "q046",
+      "question": "Where can I download an invoice for an individual order or one with multiple shipments?",
+      "expected_output": "For an individual order, open Your Orders and select Invoice next to the relevant order details; the invoice guidance says invoices become available 24 hours after the order ships. If you are an administrator, use View All Orders to locate the correct order. The invoice may also be downloaded from Business Analytics, while Pay by Invoice purchases are available in Your invoices for Pay by Invoice. For orders with multiple shipments, the separate invoice instructions say the invoice can be downloaded only from the Amazon.in website on a desktop. The two source chunks describe invoice availability timing differently: one says 24 hours after shipment, while the other says once shipped.",
+      "category": "orders",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "202119460",
+          "doc_title": "Get an invoice",
+          "heading_path": [
+            "Get an invoice",
+            "Items with a downloadable invoice",
+            "Where can I download invoices?"
+          ],
+          "chunk_ids": [
+            "874dc24e-26f0-5624-b908-021ba19a6c6c"
+          ]
+        },
+        {
+          "doc_id": "201894740",
+          "doc_title": "Print an Invoice",
+          "heading_path": [
+            "Print an Invoice"
+          ],
+          "chunk_ids": [
+            "4437b5ef-f63c-5804-9377-e97695d9cd49"
+          ]
+        }
+      ],
+      "notes": "multi-chunk cross-topic; 2 chunk(s); Combines individual/business invoice access with the desktop-only multiple-shipment constraint; preserves source timing nuance."
+    },
+    {
+      "id": "q047",
+      "question": "How late can I ask Amazon to reschedule an order delivery, and is the new date guaranteed?",
+      "expected_output": "Contact Amazon Customer Service by phone or live chat through your Amazon account to request a new delivery date. The rescheduling window is limited to three days from the original delivery date, so the requested date must fall within that period. Amazon says the team will work with you to reschedule the delivery, but it cannot guarantee that the package will arrive on the exact date requested. Delivery depends on factors such as carrier availability, your location, current delivery volume, weather, and other unforeseen circumstances. You can also check Your Orders for the specific order’s status.",
+      "category": "account",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "G2AWWB5NTK8ZPU64",
+          "doc_title": "Rescheduling Your Order Delivery",
+          "heading_path": [
+            "Rescheduling Your Order Delivery",
+            "**How to Reschedule Your Delivery?**"
+          ],
+          "chunk_ids": [
+            "781ccd00-2c27-55a1-bf69-cc88f3592645"
+          ]
+        }
+      ],
+      "notes": "single-chunk direct; 1 chunk(s); Rescheduling deadline and non-guarantee qualification."
+    },
+    {
+      "id": "q048",
+      "question": "Can I change the item quantity on an order after I have placed it?",
+      "expected_output": "The order-modification guidance says you cannot change or modify the number of items after an order has been placed. To get a different quantity, place a fresh order with the desired changes. There is a separate, limited option for shipping preferences: these can be changed in Your Account after placing the order, provided the order has not yet entered the shipping process. That shipping-preference option does not allow you to edit the item quantity. The help page therefore distinguishes between modifications to the order contents, which are not allowed, and certain preferences that may still be updated before shipping begins.",
+      "category": "account",
+      "difficulty": "medium",
+      "sources": [
+        {
+          "doc_id": "GDF5PQP4Z6SUH4CQ",
+          "doc_title": "Ordering with Amazon - FAQ",
+          "heading_path": [
+            "Ordering with Amazon - FAQ",
+            "Can I change or modify orders that are already placed?"
+          ],
+          "chunk_ids": [
+            "496c9109-9905-57a6-a68b-a6a6aa36e7b2"
+          ]
+        }
+      ],
+      "notes": "single-chunk paraphrase; 1 chunk(s); Clarifies difference between item-quantity changes and limited shipping-preference edits."
+    },
+    {
+      "id": "q049",
+      "question": "How do I place a bulk order through Amazon Business, and can I enter product identifiers in a form?",
+      "expected_output": "You can place bulk orders through Amazon Business. Open the Bulk Ordering option from the Account for Business menu, or use the bulk-order link provided in the help page. Enter the ISBNs or ASINs into the online form; alternatively, download the form, complete it, and upload it later. Amazon Business offers bulk buying for business customers at no extra cost and may also provide a quantity discount. The source does not specify a minimum quantity or guarantee a particular discount amount, so those details should not be assumed from this guidance.",
+      "category": "account",
+      "difficulty": "easy",
+      "sources": [
+        {
+          "doc_id": "GDF5PQP4Z6SUH4CQ",
+          "doc_title": "Ordering with Amazon - FAQ",
+          "heading_path": [
+            "Ordering with Amazon - FAQ",
+            "How to place Bulk Orders?"
+          ],
+          "chunk_ids": [
+            "1332b115-8388-5008-9322-916a49153503"
+          ]
+        }
+      ],
+      "notes": "single-chunk direct; 1 chunk(s); Bulk-order entry methods and stated pricing benefit; avoids inventing thresholds."
+    },
+    {
+      "id": "q050",
+      "question": "Can my previous returns or account activity affect whether I can return an item?",
+      "expected_output": "Return eligibility is based partly on account history, including account standing and shopping and returns activity over the previous six to twelve months, as well as any association with returns misuse or fraudulent activity. The policy also says that a replacement may be available only when the same seller has the exact same item in stock. If an item is eligible for return but that exact product is unavailable from the seller, Amazon may issue a refund instead of a replacement. For international customers, the policy says products are not eligible for returns, although refunds may be claimed by contacting Customer Service within five business days of delivery or the estimated delivery date.",
+      "category": "account",
+      "difficulty": "hard",
+      "sources": [
+        {
+          "doc_id": "202111910",
+          "doc_title": "Amazon.in Returns Policy",
+          "heading_path": [
+            "Amazon.in Returns Policy",
+            "General Returns Policy",
+            "(continued)"
+          ],
+          "chunk_ids": [
+            "0d9702f7-c7fe-51ce-8f2a-ba83604aa7bc"
+          ]
+        }
+      ],
+      "notes": "single-chunk paraphrase; 1 chunk(s); Account-history eligibility plus replacement-stock and international-customer conditions."
+    }
+  ]
+}

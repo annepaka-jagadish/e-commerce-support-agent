@@ -79,3 +79,9 @@ class ServiceUnavailable(AppError):
     code = "SERVICE_UNAVAILABLE"
     http_status = 503
     message = "The assistant is temporarily unavailable. Please try again."
+
+
+class InvalidCursor(AppError):
+    code = "INVALID_CURSOR"
+    http_status = 400
+    message = "The pagination cursor is invalid."
