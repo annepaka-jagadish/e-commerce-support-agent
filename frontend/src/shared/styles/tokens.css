@@ -1,0 +1,23 @@
+:root {
+  --page: #ffffff;
+  --surface: #f7f7f5;
+  --border: #e3e3df;
+  --input-border: #c9cbc7;
+  --fg: #1a1a1a;
+  --muted: #5b605e;
+  --accent: #0f766e;
+  --tint: #e4ebe9;
+  --focus: #cfe8e4;
+}
+
+.dark {
+  --page: #121414;
+  --surface: #1b1d1d;
+  --border: #2a2d2d;
+  --input-border: #3a3e3e;
+  --fg: #ecece9;
+  --muted: #a3a8a6;
+  --accent: #5ec4b6;
+  --tint: #24413d;
+  --focus: color-mix(in srgb, #5ec4b6 40%, transparent);
+}
