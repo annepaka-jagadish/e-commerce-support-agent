@@ -8,6 +8,7 @@ from fastapi import Depends, Request
 
 from support_agent.agent.contracts.chat import Caller
 from support_agent.agent.services.chat_service import ChatService
+from support_agent.agent.services.conversation_service import ConversationService
 from support_agent.auth.deps import AuthenticatedUser, get_current_user
 from support_agent.core.errors import ServiceUnavailable
 
@@ -22,3 +23,7 @@ def get_chat_service(request: Request) -> ChatService:
     if not isinstance(service, ChatService):
         raise ServiceUnavailable()  # the app started without the agent
     return service
+
+
+def get_conversation_service() -> ConversationService:
+    return ConversationService()

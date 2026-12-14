@@ -25,6 +25,7 @@ from support_agent.agent.contracts.actions import (
     ToolCallAction,
 )
 from support_agent.agent.contracts.llm import LLMResult, LLMToolCall
+from support_agent.agent.retrieval.action import parse_retrieve_arguments
 
 _NOTICES: dict[InvalidReason, str] = {
     InvalidReason.TRUNCATED: (
@@ -53,7 +54,12 @@ def _invalid(reason: InvalidReason, **fmt: str) -> InvalidAction:
     return InvalidAction(reason=reason, notice=_NOTICES[reason].format(**fmt))
 
 
-def parse_action(result: LLMResult, known_tools: Collection[str]) -> Action:
+def parse_action(
+    result: LLMResult,
+    known_tools: Collection[str],
+    *,
+    retrieval_tool_name: str | None = None,
+) -> Action:
     if result.finish_reason == "length":
         return _invalid(InvalidReason.TRUNCATED)
     if result.finish_reason == "content_filter":
@@ -62,9 +68,7 @@ def parse_action(result: LLMResult, known_tools: Collection[str]) -> Action:
     if len(result.tool_calls) > 1:
         return _invalid(InvalidReason.MULTIPLE_TOOL_CALLS)
     if result.tool_calls:
-        # Any text written next to a tool call ("let me check...") is dropped on purpose:
-        # only a RespondAction ever reaches the customer.
-        return _parse_tool_call(result.tool_calls[0], known_tools)
+        return _parse_tool_call(result.tool_calls[0], known_tools, retrieval_tool_name)
 
     text = (result.content or "").strip()
     if not text:
@@ -72,11 +76,16 @@ def parse_action(result: LLMResult, known_tools: Collection[str]) -> Action:
     return RespondAction(text=text)
 
 
-def _parse_tool_call(call: LLMToolCall, known_tools: Collection[str]) -> Action:
+def _parse_tool_call(
+    call: LLMToolCall,
+    known_tools: Collection[str],
+    retrieval_tool_name: str | None,
+) -> Action:
     if not call.id or not call.name:
         return _invalid(InvalidReason.MALFORMED_TOOL_CALL)
+    if retrieval_tool_name is not None and call.name == retrieval_tool_name:
+        return parse_retrieve_arguments(call.id, call.arguments or "")
     if call.name not in known_tools:
-        # The unknown name is deliberately not echoed back.
         return _invalid(InvalidReason.UNKNOWN_TOOL, tools=", ".join(sorted(known_tools)))
 
     raw = (call.arguments or "").strip()

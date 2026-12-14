@@ -54,7 +54,14 @@ class Settings(BaseSettings):
     agent_turn_timeout_seconds: float = Field(default=45.0, gt=0)
     agent_stale_turn_margin_seconds: float = Field(default=30.0, ge=0)
 
-    # --- /chat ---
+    embed_model_id: str = "voyage/voyage-4"
+    embed_dim: int = 1024
+    qdrant_url: str = "http://localhost:6333"
+    cors_origins: str = ""  # comma-separated: "http://localhost:5173,https://app.example.com"
+
+    @property
+    def cors_origin_list(self) -> list[str]:
+        return [o.strip() for o in self.cors_origins.split(",") if o.strip()]
 
 
 @lru_cache

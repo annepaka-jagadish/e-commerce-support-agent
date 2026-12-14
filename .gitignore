@@ -43,3 +43,8 @@ Thumbs.db
 node_modules/
 .next/
 dist/
+
+data/
+
+# Evals
+src/evals/data/

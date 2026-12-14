@@ -13,6 +13,7 @@ os.environ.setdefault(
     "postgresql://agent_admin:change_me_agent@localhost:5433/agentdb_test",
 )
 os.environ.setdefault("APP_ENV", "test")
+os.environ.setdefault("CORS_ORIGINS", "http://test.example")
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 

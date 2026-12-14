@@ -40,4 +40,10 @@ class InvalidAction:
     notice: str  # LLM-facing correction; the context builder adds the "internal notice" prefix
 
 
-Action = CallToolAction | RespondAction | InvalidAction
+@dataclass(frozen=True, slots=True)
+class RetrieveAction:
+    call_id: str
+    queries: tuple[str, ...]
+
+
+Action = CallToolAction | RetrieveAction | RespondAction | InvalidAction

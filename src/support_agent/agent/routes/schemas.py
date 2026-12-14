@@ -2,10 +2,14 @@
 
 from __future__ import annotations
 
-from typing import Literal
+from datetime import datetime
+from typing import Any, Literal
 from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict, field_validator
+
+from support_agent.agent.contracts.halt import HaltReason
+from support_agent.agent.contracts.turn import TurnStatus
 
 
 class ChatRequest(BaseModel):
@@ -29,3 +33,66 @@ class ChatResponse(BaseModel):
     reply: str
     status: Literal["completed", "halted"]
     halt_reason: str | None = None
+
+
+class ActiveTurnOut(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+    id: UUID
+    status: TurnStatus
+    started_at: datetime
+
+
+class TurnSummaryOut(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+    id: UUID
+    status: TurnStatus
+    halt_reason: HaltReason | None
+    started_at: datetime
+    ended_at: datetime | None
+    steps: int
+    tool_calls: int
+
+
+class ConversationSummaryOut(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+    id: UUID
+    title: str | None
+    created_at: datetime
+    last_active_at: datetime
+    active_turn: ActiveTurnOut | None
+
+
+class ConversationDetailOut(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+    id: UUID
+    title: str | None
+    created_at: datetime
+    last_active_at: datetime
+    active_turn: ActiveTurnOut | None
+    latest_turn: TurnSummaryOut | None
+
+
+class ConversationListOut(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+    items: list[ConversationSummaryOut]
+    next_cursor: str | None
+    has_more: bool
+
+
+class MessageOut(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+    id: int
+    turn_id: UUID
+    role: Literal["user", "assistant", "tool"]
+    content: str | None
+    tool_calls: list[dict[str, Any]] | None
+    tool_call_id: str | None
+    tool_name: str | None
+    created_at: datetime
+
+
+class MessageListOut(BaseModel):
+    model_config = ConfigDict(extra="forbid", frozen=True)
+    items: list[MessageOut]
+    next_cursor: str | None
+    has_more: bool

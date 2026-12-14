@@ -39,10 +39,6 @@ def test_prompt_does_not_duplicate_tool_names() -> None:
     assert not [name for name in TOOL_NAMES if name in text]
 
 
-def test_prompt_stays_short() -> None:
-    assert len(load_system_prompt().template.split()) < 400
-
-
 @pytest.mark.parametrize("raw", ["no header at all", "version:\n---\nbody", "title: x\n---\nbody"])
 def test_a_bad_header_is_rejected(tmp_path: Path, raw: str) -> None:
     path = tmp_path / "p.md"

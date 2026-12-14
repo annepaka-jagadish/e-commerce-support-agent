@@ -94,6 +94,10 @@ async def start_turn(
                     "content": user_message,
                 },
             )
+            await conn.execute(
+                "UPDATE conversations SET last_active_at = now() WHERE id = %(cid)s::uuid",
+                {"cid": conversation_id},
+            )
     except UniqueViolation as exc:
         if exc.diag.constraint_name == _ONE_ACTIVE_INDEX:
             raise ConversationBusy() from exc
@@ -151,3 +155,45 @@ async def finish_turn(turn_id: str, outcome: TurnOutcome) -> bool:
             (conversation_id,),
         )
     return True
+
+
+async def get_active_turn(conversation_id: str) -> dict[str, Any] | None:
+    async with agent_connection() as conn:
+        cur = await conn.execute(
+            """
+            SELECT id::text     AS id,
+                   status       AS status,
+                   started_at   AS started_at
+            FROM agent_turns
+            WHERE conversation_id = %(cid)s::uuid
+              AND status IN ('running','awaiting_approval')
+            LIMIT 1
+            """,
+            {"cid": conversation_id},
+        )
+        row = await cur.fetchone()
+    return cast("dict[str, Any] | None", row)
+
+
+async def get_latest_turn(conversation_id: str) -> dict[str, Any] | None:
+    """Most recent terminal turn (completed / halted / failed). Used for 'last outcome'."""
+    async with agent_connection() as conn:
+        cur = await conn.execute(
+            """
+            SELECT id::text         AS id,
+                   status           AS status,
+                   halt_reason      AS halt_reason,
+                   started_at       AS started_at,
+                   ended_at         AS ended_at,
+                   steps            AS steps,
+                   tool_calls       AS tool_calls
+            FROM agent_turns
+            WHERE conversation_id = %(cid)s::uuid
+              AND status NOT IN ('running','awaiting_approval')
+            ORDER BY seq DESC
+            LIMIT 1
+            """,
+            {"cid": conversation_id},
+        )
+        row = await cur.fetchone()
+    return cast("dict[str, Any] | None", row)

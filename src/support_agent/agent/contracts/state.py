@@ -13,7 +13,7 @@ from dataclasses import dataclass
 from datetime import date
 from typing import TypedDict
 
-from support_agent.agent.contracts.actions import CallToolAction
+from support_agent.agent.contracts.actions import CallToolAction, RetrieveAction
 from support_agent.agent.contracts.halt import HaltReason
 from support_agent.agent.contracts.messages import HistoryTurn, TurnItem
 from support_agent.agent.tools.context import ToolContext
@@ -22,10 +22,12 @@ from support_agent.agent.tools.context import ToolContext
 class TurnState(TypedDict):
     items: list[TurnItem]  # tool steps and corrective notices so far, in order
     pending_call: CallToolAction | None  # set by the agent node, consumed by the tool node
+    pending_retrieve: RetrieveAction | None  # set by the agent node, consumed by the retrieve node
     final_reply: str | None  # set when the turn is done (model reply or fallback)
     halt_reason: HaltReason | None  # set when the loop guard (or the tool node) stops the turn
     llm_calls: int
-    tool_calls: int
+    tool_calls: int  # gateway tool calls; retrieval calls add to this too (shared budget)
+    retrieve_calls: int  # retrievals only, for observability; not a separate budget
     tool_failures: int  # observations with status "error"
     consecutive_invalid: int
     prompt_tokens: int
@@ -38,10 +40,12 @@ def initial_state() -> TurnState:
     return TurnState(
         items=[],
         pending_call=None,
+        pending_retrieve=None,
         final_reply=None,
         halt_reason=None,
         llm_calls=0,
         tool_calls=0,
+        retrieve_calls=0,
         tool_failures=0,
         consecutive_invalid=0,
         prompt_tokens=0,

@@ -23,15 +23,16 @@ ALLOWED: dict[str, frozenset[str]] = {
     "tools": frozenset(),
     "llm": frozenset({"contracts"}),
     "prompts": frozenset({"contracts"}),
-    "actions": frozenset({"contracts"}),
+    "actions": frozenset({"contracts", "retrieval"}),
     "guards": frozenset({"contracts"}),
-    "nodes": frozenset({"contracts", "prompts", "actions", "guards"}),
+    "nodes": frozenset({"contracts", "prompts", "actions", "guards", "retrieval"}),
     "graph": frozenset({"contracts", "nodes"}),
     "memory": frozenset({"contracts"}),
     "runtime": frozenset({"contracts", "graph"}),
     "services": frozenset({"contracts", "memory", "runtime", "tools"}),
     "routes": frozenset({"contracts", "services"}),
     "adapters": frozenset({"contracts", "tools"}),
+    "retrieval": frozenset({"contracts"}),
 }
 
 # top-level modules in agent/ that may import anything (they assemble the pieces)

@@ -21,8 +21,12 @@ from support_agent.agent.memory.checkpointer import Checkpointer
 from support_agent.agent.nodes.agent import make_agent_node
 from support_agent.agent.nodes.fallback import fallback
 from support_agent.agent.nodes.loop_guard import make_loop_guard_node
+from support_agent.agent.nodes.retrieve import make_retrieve_node
 from support_agent.agent.nodes.tool_executor import make_tool_executor_node
 from support_agent.agent.prompts.loader import SystemPrompt, load_system_prompt
+from support_agent.agent.retrieval.action import RETRIEVE_TOOL_NAME
+from support_agent.agent.retrieval.bootstrap import build_retriever
+from support_agent.agent.retrieval.types import Retriever
 from support_agent.agent.runtime.agent_runtime import AgentRuntime
 from support_agent.agent.services.chat_service import ChatService
 from support_agent.agent.tools.audit import EcomDbAuditSink
@@ -57,6 +61,7 @@ def build_runtime(
     settings: Settings,
     *,
     executor: ToolExecutor,
+    retriever: Retriever | None = None,
     llm: LLMClient | None = None,
     system_prompt: SystemPrompt | None = None,
     checkpointer: Any | None = None,
@@ -72,8 +77,14 @@ def build_runtime(
             executor=executor,
             system_prompt=prompt,
             window_turns=settings.history_window_turns,
+            retrieval_tool_name=RETRIEVE_TOOL_NAME if retriever is not None else None,
         ),
         tool_executor=make_tool_executor_node(executor=executor, limits=limits),
+        retrieve=(
+            make_retrieve_node(retriever=retriever, limits=limits)
+            if retriever is not None
+            else None
+        ),
         fallback=fallback,
         checkpointer=checkpointer,
     )
@@ -143,6 +154,7 @@ async def start_agent(settings: Settings) -> AgentApp:
         stack = build_runtime(
             settings,
             executor=GatewayExecutor(build_gateway(settings)),
+            retriever=build_retriever(settings),
             llm=llm,
             checkpointer=checkpointer.saver,
         )

@@ -7,7 +7,7 @@ object other packages see; it hides the framework.
 
 from __future__ import annotations
 
-from collections.abc import AsyncIterator, Awaitable, Callable
+from collections.abc import AsyncIterator, Awaitable, Callable, Hashable
 from typing import Any, Protocol
 
 from langchain_core.runnables import RunnableConfig
@@ -57,6 +57,7 @@ def build_graph(
     agent: NodeFn,
     tool_executor: NodeFn,
     fallback: NodeFn,
+    retrieve: NodeFn | None = None,
     checkpointer: Any | None = None,
 ) -> TurnGraph:
     graph = StateGraph(TurnState)
@@ -71,15 +72,22 @@ def build_graph(
         routing.after_guard,
         {routing.FALLBACK: routing.FALLBACK, routing.AGENT: routing.AGENT},
     )
-    graph.add_conditional_edges(
-        routing.AGENT,
-        routing.after_agent,
-        {
-            routing.DONE: END,
-            routing.TOOL_EXECUTOR: routing.TOOL_EXECUTOR,
-            routing.LOOP_GUARD: routing.LOOP_GUARD,
-        },
-    )
+
+    agent_targets: dict[Hashable, str] = {
+        routing.DONE: END,
+        routing.TOOL_EXECUTOR: routing.TOOL_EXECUTOR,
+        routing.LOOP_GUARD: routing.LOOP_GUARD,
+    }
+    if retrieve is not None:
+        graph.add_node(routing.RETRIEVE, _with_env(retrieve))
+        agent_targets[routing.RETRIEVE] = routing.RETRIEVE
+        graph.add_conditional_edges(
+            routing.RETRIEVE,
+            routing.after_retrieve,
+            {routing.FALLBACK: routing.FALLBACK, routing.LOOP_GUARD: routing.LOOP_GUARD},
+        )
+
+    graph.add_conditional_edges(routing.AGENT, routing.after_agent, agent_targets)
     graph.add_conditional_edges(
         routing.TOOL_EXECUTOR,
         routing.after_tool,
