@@ -8,7 +8,6 @@ from deepeval.metrics import (
     BaseMetric,
     ContextualPrecisionMetric,
     ContextualRecallMetric,
-    ContextualRelevancyMetric,
 )
 from deepeval.models import DeepEvalBaseLLM
 

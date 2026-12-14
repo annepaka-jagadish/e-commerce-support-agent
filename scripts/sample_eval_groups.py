@@ -97,10 +97,7 @@ def load_chunks(client: QdrantClient, collections: list[str]) -> list[dict[str, 
                 if tokens < MIN_TOKENS:
                     continue
                 raw_vec = pt.vector
-                if isinstance(raw_vec, dict):
-                    dense_vec = raw_vec.get("dense")
-                else:
-                    dense_vec = raw_vec
+                dense_vec = raw_vec.get("dense") if isinstance(raw_vec, dict) else raw_vec
                 if not dense_vec:
                     continue
                 chunks.append(
@@ -195,7 +192,7 @@ def _pick_from_sources(
                 break
             if c["chunk_id"] in used_chunk_ids or c["doc_id"] in used_doc_ids:
                 continue
-            if not is_band_ok(picked + [c]):
+            if not is_band_ok([*picked, c]):
                 continue
             picked.append(c)
             used_doc_ids.add(c["doc_id"])
@@ -327,7 +324,7 @@ def build_b4(chunks: list[dict[str, Any]], rng: random.Random, count: int) -> li
             candidates = by_doc[doc_id].copy()
             rng.shuffle(candidates)
             for candidate in candidates:
-                if is_band_ok(picked + [candidate]):
+                if is_band_ok([*picked, candidate]):
                     picked.append(candidate)
                     break
         if len(picked) >= 2:

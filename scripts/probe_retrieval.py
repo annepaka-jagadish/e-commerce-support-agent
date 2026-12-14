@@ -88,9 +88,10 @@ async def main(top_n: int, out_dir: Path) -> None:
     latencies = sorted(r["latency_ms"] for r in records)
     print(f"\nlatency p50={latencies[len(latencies) // 2]}ms  max={latencies[-1]}ms")
 
-    out_dir.mkdir(parents=True, exist_ok=True)
+    await asyncio.to_thread(out_dir.mkdir, parents=True, exist_ok=True)
     out = out_dir / f"probe_{datetime.now():%Y%m%d_%H%M%S}.json"
-    out.write_text(json.dumps(records, indent=2, ensure_ascii=False), encoding="utf-8")
+    contents = json.dumps(records, indent=2, ensure_ascii=False)
+    await asyncio.to_thread(out.write_text, contents, encoding="utf-8")
     print(f"full results: {out}")
 
 

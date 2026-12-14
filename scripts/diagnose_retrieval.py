@@ -47,7 +47,9 @@ def show_collection(client: Any, name: str) -> None:
         if isinstance(vec, dict) and "sparse" in vec:
             sp = vec["sparse"]
             print(
-                f"  sample stored sparse: {len(sp.indices)} indices, first={sp.indices[:5]} values={[round(v, 3) for v in sp.values[:5]]}"
+                f"  sample stored sparse: {len(sp.indices)} indices, "
+                f"first={sp.indices[:5]} values="
+                f"{[round(v, 3) for v in sp.values[:5]]}"
             )
 
 
@@ -95,7 +97,8 @@ def main(repeat: int, depth: int) -> None:
         sp = next(iter(sparse_model.query_embed([q])))
         sparse_q = qm.SparseVector(indices=sp.indices.tolist(), values=sp.values.tolist())
         print(
-            f"  sparse encode: {ms(t0)}ms  tokens={len(sparse_q.indices)} values={[round(v, 3) for v in sparse_q.values[:5]]}"
+            f"  sparse encode: {ms(t0)}ms  tokens={len(sparse_q.indices)} "
+            f"values={[round(v, 3) for v in sparse_q.values[:5]]}"
         )
 
         results: dict[tuple[str, str], list[Any]] = {}
@@ -125,7 +128,8 @@ def main(repeat: int, depth: int) -> None:
                 doc_idx = set(vec["sparse"].indices)
                 common = doc_idx & set(sparse_q.indices)
                 print(
-                    f"  top dense hit stored sparse has {len(doc_idx)} indices; shared with query: {len(common)}"
+                    f"  top dense hit stored sparse has {len(doc_idx)} indices; "
+                    f"shared with query: {len(common)}"
                 )
 
 

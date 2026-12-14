@@ -51,7 +51,7 @@ async def collect(
     for q in questions:
         try:
             bundle = await retriever.search([q.question], candidate_depth=depth, rrf_k=rrf_k)
-        except Exception as e:  # noqa: BLE001
+        except Exception as e:
             out[q.id] = Retrieved("error", 0, f"{type(e).__name__}: {e}")
             continue
         err = None
